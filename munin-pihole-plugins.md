@@ -3,13 +3,13 @@
 [Munin](https://munin-monitoring.org) [plugins](https://gallery.munin-monitoring.org) and management script for monitoring various [Pi-hole®](https://github.com/pi-hole/pi-hole) statistics.
 
 ## Index
-* [Usage](./Usage.md)
-* [Command List](./Command_list.md)
-* [Configuration](./Configuration.md)
-* [Uninstall](./Uninstall.md)
-* [Help](./Help.md)
-* [Contact](./Contact.md)
-* [Related Projects](./Related_Projects.md)
+* [Usage](/docs/Usage.md)
+* [Command List](/docs/Command_list.md)
+* [Configuration](/docs/Configuration.md)
+* [Uninstall](/docs/Uninstall.md)
+* [Help](/docs/Help.md)
+* [Contact](/docs/Contact.md)
+* [Related Projects](/docs/Related_Projects.md)
 
 ![alt text][logo]
 
