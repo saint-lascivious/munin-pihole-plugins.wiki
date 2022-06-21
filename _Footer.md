@@ -11,4 +11,4 @@
 |:---:|:---:|:---:|:---:|:---:|
 | [Home][home] | [Install][install] | [Configuration][configuration] | [Uninstall][uninstall] | [Help][help] |
 
-
+<sup><sub>munin-pihole-plugins - saint-lacivious (Hayden Pearce), 2022</sub></sup>
