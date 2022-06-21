@@ -7,7 +7,7 @@
 [uninstall]: Uninstall
 
 | [[/images/icons/Home.png]] | [[/images/icons/Install.png]] | [[/images/icons/Configuration.png]] |  [[/images/icons/Uninstall.png]] |  [[/images/icons/Help.png]] |
-|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|
 | [Home][home] | [Install][install] | [Configuration][configuration] | [Uninstall][uninstall] | [Help][help] |
 
 
