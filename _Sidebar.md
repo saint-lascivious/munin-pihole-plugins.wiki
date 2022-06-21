@@ -3,11 +3,11 @@
 [contact]: Contact
 [help]: Help
 [home]: Home
+[install]: Install
 [related_projects]: Related_Projects
 [uninstall]: Uninstall
-[usage]: Usage
 * [Home][home]
-* [Usage][usage]
+* [Install][install]
 * [Command List][command_list]
 * [Configuration][configuration]
 * [Uninstall][uninstall]
