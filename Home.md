@@ -2,7 +2,6 @@
 
 Welcome to the **munin-pihole-plugins** wiki.
 
-## Index
 [command_list]: Command_List
 [configuration]: Configuration
 [contact]: Contact
