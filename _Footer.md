@@ -7,7 +7,7 @@
 [install]: Install
 [uninstall]: Uninstall
 
-| [[/images/icons/black/Home.png#gh-light-mode-only]][[/images/icons/white/Home.png#gh-dark-mode-only]] | [[/images/icons/Install.png]] | [[/images/icons/Configuration.png]] |  [[/images/icons/Uninstall.png]] |  [[/images/icons/Help.png]] |
+| [[/images/icons/Home.png]] | [[/images/icons/Install.png]] | [[/images/icons/Configuration.png]] |  [[/images/icons/Uninstall.png]] |  [[/images/icons/Help.png]] |
 |:---:|:---:|:---:|:---:|:---:|
 | [Home][home] | [Install][install] | [Configuration][configuration] | [Uninstall][uninstall] | [Help][help] |
 
