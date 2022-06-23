@@ -11,4 +11,4 @@
 |:---:|:---:|:---:|:---:|:---:|
 | [Home][home] | [Install][install] | [Configuration][configuration] | [Uninstall][uninstall] | [Help][help] |
 
-<p align="right"><sup><sub>munin-pihole-plugins - saint-lacivious (Hayden Pearce), 2022</sub></sup></p>
+<p align="right"><sup><sub>[munin-pihole-plugins](https://github.com/saint-lascivious/munin-pihole-plugins) - © [saint-lacivious](https://github.com/saint-lascivious) [(Hayden Pearce)](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Contact), 2022</sub></sup></p>
