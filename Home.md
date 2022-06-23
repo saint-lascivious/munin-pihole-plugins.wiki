@@ -12,6 +12,7 @@ Welcome to the **munin-pihole-plugins** wiki.
 [help]: Help
 [install]: Install
 [related_projects]: Related_Projects
+[security_policy[: Security_Policy
 [uninstall]: Uninstall
 * [About][about]
 * [Command List][command_list]
@@ -23,6 +24,7 @@ Welcome to the **munin-pihole-plugins** wiki.
 * [Contact][contact]
 * [Contribute][contributing]
 * [Code of Conduct][code_of_conduct]
+* [Security Policy][security_policy]
 * [Related Projects][related_projects]
 
 [[/images/Wurmple.png]]

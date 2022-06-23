@@ -9,6 +9,7 @@
 [home]: Home
 [install]: Install
 [related_projects]: Related_Projects
+[security_policy]: Security_Policy
 [uninstall]: Uninstall
 * [Home][home]
 * [About][about]
@@ -21,5 +22,6 @@
 * [Contact][contact]
 * [Contribute][contributing]
 * [Code of Conduct][code_of_conduct]
+* [Security Policy][security_policy]
 * [Related Projects][related_projects]
 
