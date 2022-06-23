@@ -21,18 +21,7 @@ The chosen branch [can be changed][configuration] at any later time if desired.
 ```
 ./munin-pihole-plugins --install
 ```
-Dependencies are checked and met automatically using `dpkg-query` and `apt` respectively. A copy of the `munin-pihole-plugins` script will be installed on the host in `/usr/local/bin` by default. The munin-pihole-plugins script directory can be [configured](https://github.com/saint-lascivious/munin-pihole-plugins#script-configuration), or the `munin-pihole-plugins` script installation may be disabled entirely.
-
-| Optional Install Parameter | GNU long option | Function |
-| --- | --- | --- |
-| `-p`, `plugins` | `--plugins` | Install and configure `munin-node`, and `munin-pihole-plugins` plugins |
-| `-P`, `plugins-only` | `--plugins-only` | As above, skipping dependency satisfaction |
-| `-s`, `script` | `--script` | Install the munin-pihole-plugins script |
-| `-S`, `script-only` | `--script-only` | As above, skipping dependency satisfaction |
-| `-w`, `webserver` | `--webserver` | Install and configure `munin`, `lighttpd` and `lighttpd-external-munin-proxy` |
-| `-W`, `webserver-only` | `--webserver-only` | As above, skipping dependency satisfaction |
-
-Example: `munin-pihole-plugins --install --plugins`
+Dependencies are checked and met automatically using `dpkg-query` and `apt` respectively. A copy of the `munin-pihole-plugins` script will be installed on the host in `/usr/local/bin` by default. The munin-pihole-plugins script directory can be [configured](https://github.com/saint-lascivious/munin-pihole-plugins#script-configuration), or the `munin-pihole-plugins` script installation may be [disabled entirely](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_script).
 
 ## Step Three: …Wait
 * Wait, around five minutes

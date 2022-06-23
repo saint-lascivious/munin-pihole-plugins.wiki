@@ -1,4 +1,6 @@
 [about]: About
+[advanced_install]: Advanced_Install
+[advanced_uninstall]: Advanced_Uninstall
 [code_of_conduct]: Code_of_Conduct
 [command_list]: Command_List
 [configuration]: Configuration
@@ -17,7 +19,9 @@
 * [Configuration][configuration]
 * [Example Graph Gallery][example_graph_gallery]
 * [Install][install]
+    * [Advanced Install][advanced_install]
 * [Uninstall][uninstall]
+    * [Advanced Uninstall][advanced_uninstall]
 * [Help][help]
 * [Contact][contact]
 * [Contribute][contributing]
