@@ -11,7 +11,7 @@ Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring 
 
 ## What Systems Does `munin-pihole-plugins` Run On?
 [configuration]: Configuration
-The management script has been constructed and tested primarily within Debian and Ubuntu derivative environments, with dependency satisfaction revolves around `dpkg` and `apt`. The intention is that `munin-pihole-plugins` and `pihole` are deployed on the same server, as there are several common dependencies, but this does not necessarily have to be the case and the plugin(s) are capable of being configured to monitor a remote `pihole` instance.
+The management script has been constructed and tested primarily within Debian and Ubuntu derivative environments, with dependency satisfaction revolving around `dpkg-query` and `apt`. The intention is that `munin-pihole-plugins` and `pihole` are deployed on the same server, as there are several common dependencies, but this does not necessarily have to be the case and the plugin(s) are capable of being configured to monitor a remote `pihole` instance.
 
 In short, if the machine can run [Pi-hole®](https://github.com/pi-hole/pi-hole), it can probably run `munin-pihole-plugins` as well. The defaults should Just Work™ in the majority of cases, but if not, `munin-pihole-plugins` is able to be [extensively configured][configuration].
 
