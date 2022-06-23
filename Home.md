@@ -23,4 +23,4 @@ Welcome to the **munin-pihole-plugins** wiki.
 * [Code of Conduct][code_of_conduct]
 * [Related Projects][related_projects]
 
-![Using the spikes on its rear end, Wurmple peels the bark off trees and feeds on the sap that oozes out. This Pokémon's feet are tipped with suction pads that allow it to cling to glass without slipping.](/images/Wurmple.png)
+[[/images/Wurmple.png]]
