@@ -12,7 +12,7 @@ Welcome to the **munin-pihole-plugins** wiki.
 [help]: Help
 [install]: Install
 [related_projects]: Related_Projects
-[security_policy[: Security_Policy
+[security_policy]: Security_Policy
 [uninstall]: Uninstall
 * [About][about]
 * [Command List][command_list]
