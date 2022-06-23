@@ -1,5 +1,6 @@
-## Command List
-* List of `munin-pihole-plugins` commands
+# Command List
+
+## List of `munin-pihole-plugins` commands
 
 Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 
@@ -15,7 +16,7 @@ Type `--help [OPTION]` for more detailed explanations of each command
 
 Example: `munin-pihole-plugins --help install`
 
-* List of optional parameters for the `-i`, `install`, `--install` and `-u`, `uninstall`, `--uninstall` commands
+## List of optional parameters for the `-i`, `install`, `--install` and `-u`, `uninstall`, `--uninstall` commands
 
 Basic installation or uninstallation tasks can be governed by passing an optional parameter to the `--install` or `--uninstall` commands.
 

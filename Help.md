@@ -1,3 +1,5 @@
+# Help
+
 ## Help! My graphs aren't showing up!
 [contact]: Contact
 * Be patient
