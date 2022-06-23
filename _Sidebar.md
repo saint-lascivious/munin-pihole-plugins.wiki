@@ -4,6 +4,7 @@
 [configuration]: Configuration
 [contact]: Contact
 [contributing]: Contributing
+[example_graph_gallery]: Example_Graph_Gallery
 [help]: Help
 [home]: Home
 [install]: Install
@@ -13,6 +14,7 @@
 * [About][about]
 * [Command List][command_list]
 * [Configuration][configuration]
+* [Example Graph Gallery][example_graph_gallery]
 * [Install][install]
 * [Uninstall][uninstall]
 * [Help][help]
@@ -20,3 +22,4 @@
 * [Contribute][contributing]
 * [Code of Conduct][code_of_conduct]
 * [Related Projects][related_projects]
+

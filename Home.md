@@ -8,6 +8,7 @@ Welcome to the **munin-pihole-plugins** wiki.
 [configuration]: Configuration
 [contact]: Contact
 [contributing]: Contributing
+[example_graph_gallery]: Example_Graph_Gallery
 [help]: Help
 [install]: Install
 [related_projects]: Related_Projects
@@ -15,6 +16,7 @@ Welcome to the **munin-pihole-plugins** wiki.
 * [About][about]
 * [Command List][command_list]
 * [Configuration][configuration]
+* [Example Graph Gallery][example_graph_gallery]
 * [Install][install]
 * [Uninstall][uninstall]
 * [Help][help]
