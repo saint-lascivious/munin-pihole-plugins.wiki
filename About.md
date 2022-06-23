@@ -15,7 +15,7 @@ The management script has been constructed and tested primarily within Debian an
 
 In short, if the machine can run [Pi-hole®](https://github.com/pi-hole/pi-hole), it can probably run `munin-pihole-plugins` as well. The defaults should Just Work™ in the majority of cases[^3], but if not, `munin-pihole-plugins` is able to be [extensively configured][configuration].
 
-## You Said "plugin(s), But I only See One. What Gives?
+## You Said "plugin(s)", But I only See One. What Gives?
 The `pihole_` plugin script is a monolithic plugin that operates differently depending on the basename it is executed with, allowing a single script to offer a range of possible functions. The `munin-pihole-plugins` management script manages selected plugins via symbolic link to the primary plugin script.
 
 [^1]: Depending on connection and system speed for download and install of any currently uninstalled dependencies respectively.
