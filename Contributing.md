@@ -1,20 +1,22 @@
+# Contributing
+
 ## Contributing to munin-pihole-plugins
 
 [code_of_conduct]: Code_of_Conduct
 
-Hi there! We're thrilled that you'd like to contribute to this project. Your help is essential for keeping it great.
+Hi there! We're thrilled that you'd like to contribute to this project. Your help is essential for keeping it great, and making it better.
 
-Please note that this project is released with a [Contributor Code of Conduct][code_of_conduct]. By participating in this project you agree to abide by its terms.
+Please note that this project is released with a [Contributor Code of Conduct][code_of_conduct], and that by participating in this project you agree to abide by its terms.
 
 ## Issues and PRs
 
 [security_policy]: Security_Policy
 
-If you have suggestions for how this project could be improved, or want to report a bug, open an issue! We'd love all and any contributions. If you have questions, too, we'd love to hear them.
+If you have suggestions for how this project could be improved, or want to report a bug, open an issue on the [Issues Tracker!](https://github.com/saint-lascivious/munin-pihole-plugins/issues) We'd love all and any contributions. If you have questions, too, we'd love to hear them.
 
-We'd also love PRs. If you're thinking of a large PR, we advise opening up an issue first to talk about it, though! Look at the links below if you're not sure how to open a PR.
+We'd also love [Pull Requests](https://github.com/saint-lascivious/munin-pihole-plugins/pulls), check out the links below if you're not sure how to open a PR. If you're thinking of a large PR, we advise opening up an issue first to talk about it, though!
 
-For disclosures of a sensitive nature, please refer to the [Security Policy][security_policy].
+For disclosures pertaining to the security of `munin-pihole-plugins` please refer to the [Security Policy][security_policy].
 
 ## Submitting a PR
 
