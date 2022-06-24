@@ -31,7 +31,7 @@ Welcome to the **munin-pihole-plugins** wiki.
 * [Security Policy][security_policy]
 * [Related Projects][related_projects]
 
-[[/images/Wurmple.png]]
+[[/images/mascot/Wurmple.png]]
 
 [next_page]: About
 * [Next Page: About][next_page]
