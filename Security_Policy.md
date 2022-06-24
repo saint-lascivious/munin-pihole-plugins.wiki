@@ -15,3 +15,6 @@ Your assistance is invaluable in helping to keep `munin-pihole-plugins` secure.
 Disclosures relating to the security (or insecurity rather) of `munin-pihole-plugins` can be directed in confidence to the following address:
 
  - security.munin-pihole-plugins@sainternet.xyz
+
+[next_page]: Related_Projects
+* [Next Page: Related Projects][next_page]

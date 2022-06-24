@@ -16,3 +16,6 @@ Usage: `munin-pihole-plugins --uninstall [OPTION]`
 | `-W`, `webserver-only` | `--webserver-only` | As above, skipping dependency removal |
 
 Example: `munin-pihole-plugins --uninstall --script`
+
+[next_page]: Help
+* [Next Page: Help][next_page]

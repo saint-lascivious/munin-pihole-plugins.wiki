@@ -16,3 +16,6 @@ Usage: `munin-pihole-plugins --install [OPTION]`
 | `-W`, `webserver-only` | `--webserver-only` | As above, skipping dependency satisfaction |
 
 Example: `munin-pihole-plugins --install --plugins`
+
+[next_page]: Uninstall
+* [Next Page: Uninstall][next_page]

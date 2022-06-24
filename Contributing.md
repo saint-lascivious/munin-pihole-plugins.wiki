@@ -41,3 +41,6 @@ Work in Progress pull requests are also welcome to get feedback early on, or if 
 - [Git Cheat Sheets](https://training.github.com/)
 - [Using Pull Requests](https://help.github.com/articles/about-pull-requests/)
 - [GitHub Help](https://help.github.com)
+
+[next_page]: Code_of_Conduct
+* [Next Page: Code of Conduct][next_page]

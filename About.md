@@ -17,3 +17,6 @@ In short, if the machine can run [Pi-hole®](https://github.com/pi-hole/pi-hole)
 
 ## You Said "plugin(s)", But I only See One. What Gives?
 The `pihole_` plugin script is a monolithic plugin that operates differently depending on the basename it is executed with, allowing a single script to offer a range of possible functions. The `munin-pihole-plugins` management script manages selected plugins via symbolic link to the primary plugin script.
+
+[next_page]: Command_List
+* [Next Page][next_page]

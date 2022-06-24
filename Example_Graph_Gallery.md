@@ -45,3 +45,6 @@ This plugin shows Pi-hole®'s blocking status.
 [[/images/gallery/pihole_unique_domains-day.png]]
 
 This plugin shows unique domains seen by Pi-hole®.
+
+[next_page]: Install
+* [Next Page: Install][next_page]

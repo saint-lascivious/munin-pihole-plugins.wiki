@@ -32,3 +32,6 @@ Welcome to the **munin-pihole-plugins** wiki.
 * [Related Projects][related_projects]
 
 [[/images/Wurmple.png]]
+
+[next_page]: About
+* [Next Page: About][next_page]

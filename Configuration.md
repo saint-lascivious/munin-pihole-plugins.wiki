@@ -189,3 +189,6 @@ Sets the munin-pihole-plugins script verbosity level on a scale from `0` to `4`,
 | `2` | ++ Questions and Warnings |
 | `3` | +++ Information |
 | `4` | ++++ Additional Information |
+
+[next_page]: Example_Graph_Gallery
+* [Next Page: Example Graph Gallery][next_page]

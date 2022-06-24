@@ -15,3 +15,6 @@ Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 Type `--help [OPTION]` for more detailed explanations of each command
 
 Example: `munin-pihole-plugins --help install`
+
+[next_page]: Configuration
+* [Next Page: Configuration][next_page]
