@@ -1,6 +1,6 @@
 # Advanced Uninstall
 
-##* List of optional parameters for the `-u`, `uninstall`, `--uninstall` command
+## List of optional parameters for the `-u`, `uninstall`, `--uninstall` command
 
 Basic installation or uninstallation tasks can be governed by passing an optional parameter to the `--uninstall` command.
 

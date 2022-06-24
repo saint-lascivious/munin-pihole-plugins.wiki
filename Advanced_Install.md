@@ -1,6 +1,6 @@
 # Advanced Install
 
-##* List of optional parameters for the `-i`, `install`, `--install` command
+## List of optional parameters for the `-i`, `install`, `--install` command
 
 Basic installation or uninstallation tasks can be governed by passing an optional parameter to the `--install` command.
 
