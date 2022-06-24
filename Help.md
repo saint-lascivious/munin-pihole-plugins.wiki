@@ -2,7 +2,7 @@
 
 ## Help! Something Went Wrong With Installation!
 * Add more verbosity
-As a first step, try changing the [VERBOSITY_LEVEL](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level) to the maximum value of `4`, and then running the installation again. This may give you more indication as to exactly what is going wrong.
+As a first step, try changing the [VERBOSITY_LEVEL](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity-level) to the maximum value of `4`, and then running the installation again. This may give you more indication as to exactly what is going wrong.
 
 If if the issue remains a mystery, and/or you are unable to resolve it yourself, see below.
 

@@ -21,7 +21,7 @@ The chosen branch [can be changed][configuration] at any later time if desired.
 ```
 ./munin-pihole-plugins --install
 ```
-Dependencies are checked and met automatically using `dpkg-query` and `apt` respectively. A copy of the `munin-pihole-plugins` script will be installed on the host in `/usr/local/bin` by default. The munin-pihole-plugins script directory can be [configured](https://github.com/saint-lascivious/munin-pihole-plugins#script-configuration), or the `munin-pihole-plugins` script installation may be [disabled entirely](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_script).
+Dependencies are checked and met automatically using `dpkg-query` and `apt` respectively. A copy of the `munin-pihole-plugins` script will be installed on the host in `/usr/local/bin` by default. The munin-pihole-plugins script directory can be [configured](https://github.com/saint-lascivious/munin-pihole-plugins#script-configuration), or the `munin-pihole-plugins` script installation may be [disabled entirely](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install-script).
 
 ## Step Three: …Wait
 * Wait, around five minutes
