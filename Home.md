@@ -34,4 +34,4 @@ Welcome to the **munin-pihole-plugins** wiki.
 [[/images/mascot/Wurmple.png]]
 
 [next_page]: About
-* [Next Page: About][next_page]
+[Next Page: About][next_page]

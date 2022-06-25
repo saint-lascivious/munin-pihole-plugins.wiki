@@ -13,4 +13,6 @@ saint@sainternet.xyz
 [saint-lascivious](https://www.reddit.com/user/saint-lascivious)
 
 [next_page]: Contributing
-* [Next Page: Contributing][next_page]
+[previous_page]: Help
+[Next Page: Contributing][next_page]
+[Previous Page: Help][previous_page]

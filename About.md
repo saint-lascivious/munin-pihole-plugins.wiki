@@ -5,9 +5,10 @@ To expand on the project's tag line somewhat, `munin-pihole-plugins` is a [Munin
 
 ## Okay, Sure, …Why?
 [command_list]: Command_List
-Pi-hole®'s web interface is fine and dandy for telling you what is happening right now, or over the last 24 hour period, but what if we wanted to know what was happening at a precise time yesterday? Or the day before? What if we have multiple Pi-hole® servers? What if we wanted to see correlation over indeterminate periods of time? Pi-hole®'s long term query database can only tell us so much, and it may not even be enabled.
+[installation]: Install
+[Pi-hole®](https://github.com/pi-hole/pi-hole)'s web interface is fine and dandy for telling you what is happening right now, or over the last 24 hour period, but what if we wanted to know what was happening at a precise time yesterday? Or the day before? What if we have multiple Pi-hole® servers? What if we wanted to see correlation over indeterminate periods of time? Pi-hole®'s long term query database can only tell us so much, and it may not even be enabled.
 
-Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring distributed system monitoring platforms to the masses… More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognizing that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing deployment in a few simple [commands][command_list], in ~5 minutes or less.
+Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring distributed system monitoring platforms to the masses… More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognizing that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing [installation][install] in a few simple [commands][command_list], in ~5 minutes or less.
 
 ## What Systems Does `munin-pihole-plugins` Run On?
 [configuration]: Configuration
@@ -19,4 +20,6 @@ In short, if the machine can run [Pi-hole®](https://github.com/pi-hole/pi-hole)
 The `pihole_` plugin script is a monolithic plugin that operates differently depending on the basename it is executed with, allowing a single script to offer a range of possible functions. The `munin-pihole-plugins` management script manages selected plugins via symbolic link to the primary plugin script.
 
 [next_page]: Command_List
-* [Next Page][next_page]
+[previous_page]: Home
+[Next Page: Command List][next_page]
+[Previous Page: Home][previous_page]

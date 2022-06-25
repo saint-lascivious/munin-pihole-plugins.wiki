@@ -17,4 +17,6 @@ Disclosures relating to the security (or insecurity rather) of `munin-pihole-plu
  - security.munin-pihole-plugins@sainternet.xyz
 
 [next_page]: Related_Projects
-* [Next Page: Related Projects][next_page]
+[previous_page]: Code_of_Conduct
+[Next Page: Related Projects][next_page]
+[Previous Page: Code of Conduct][previous_page]

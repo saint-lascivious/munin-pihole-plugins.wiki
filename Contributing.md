@@ -43,4 +43,6 @@ Work in Progress pull requests are also welcome to get feedback early on, or if 
 - [GitHub Help](https://help.github.com)
 
 [next_page]: Code_of_Conduct
-* [Next Page: Code of Conduct][next_page]
+[previous_page]: Contact
+[Next Page: Code of Conduct][next_page]
+[Previous Page: Contact][previous_page]

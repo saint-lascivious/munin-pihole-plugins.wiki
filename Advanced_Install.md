@@ -18,4 +18,6 @@ Usage: `munin-pihole-plugins --install [OPTION]`
 Example: `munin-pihole-plugins --install --plugins`
 
 [next_page]: Uninstall
-* [Next Page: Uninstall][next_page]
+[previous_page]: Install
+[Next Page: Uninstall][next_page]
+[Previous Page: Install][previous_page]

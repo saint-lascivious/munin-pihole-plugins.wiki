@@ -18,4 +18,6 @@ Usage: `munin-pihole-plugins --uninstall [OPTION]`
 Example: `munin-pihole-plugins --uninstall --script`
 
 [next_page]: Help
-* [Next Page: Help][next_page]
+[previous_page]: Uninstall
+[Next Page: Help][next_page]
+[Previous Page: Uninstall][previous_page]

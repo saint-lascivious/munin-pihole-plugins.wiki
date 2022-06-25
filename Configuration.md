@@ -161,18 +161,17 @@ A space separated list of `munin-pihole-plugins` plugin IDs used to determine wh
 
 | Plugin ID | Description |
 | --- | --- |
-| `blocked` | This plugin shows the number of domains blocked by Pi-hole®. |
-| `cache` | This plugin shows Pi-hole®'s cache. |
-| `cache_by_type` | This plugin shows Pi-hole®'s cache by type. |
-| `clients` | This plugin shows clients seen by Pi-hole®. |
-| `percent` | This plugin shows Pi-hole®'s blocked query percentage. |
-| `queries` | This plugin shows queries seen by Pi-hole®. |
-| `replies_by_type` | This plugin shows Pi-hole®'s replies by type. |
-| `status` | This plugin shows Pi-hole®'s blocking status. |
-| `unique_domains` | This plugin shows unique domains seen by Pi-hole®. |
+| `blocked` | [This plugin shows the number of domains blocked by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_blocked) |
+| `cache` | This plugin shows Pi-hole®'s cache.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache) |
+| `cache_by_type` | This plugin shows Pi-hole®'s cache by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache_by_type) |
+| `clients` | This plugin shows clients seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_clients) |
+| `percent` | This plugin shows Pi-hole®'s blocked query percentage.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_percent) |
+| `queries` | This plugin shows queries seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries) |
+| `replies_by_type` | This plugin shows Pi-hole®'s replies by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_replies_by_type) |
+| `status` | This plugin shows Pi-hole®'s blocking status.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) |
+| `unique_domains` | This plugin shows unique domains seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_unique_domains) |
 
 Example: `export PLUGIN_LIST="blocked percent unique_domains"`
-
 
 #### PROXY_CONFIG_DIR
 * `PROXY_CONFIG_DIR`
@@ -213,4 +212,6 @@ Sets the munin-pihole-plugins script verbosity level on a scale from `0` to `4`,
 | `4` | ++++ Additional Information |
 
 [next_page]: Example_Graph_Gallery
-* [Next Page: Example Graph Gallery][next_page]
+[previous_page]: Command_List
+[Next Page: Example Graph Gallery][next_page]
+[Previous Page: Command List][previous_page]

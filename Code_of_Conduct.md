@@ -132,4 +132,6 @@ at [https://www.contributor-covenant.org/translations][translations].
 [translations]: https://www.contributor-covenant.org/translations
 
 [next_page]: Security_Policy
-* [Next Page: Security Policy][next_page]
+[previous_page]: Contributing
+[Next Page: Security Policy][next_page]
+[Previous Page: Contributing][previous_page]
