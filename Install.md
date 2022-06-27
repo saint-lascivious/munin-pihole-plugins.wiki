@@ -15,7 +15,7 @@ curl -sSL munin-pihole-plugins-dev.sainternet.xyz -o munin-pihole-plugins && chm
 
 The chosen branch [can be changed](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#branch) at any later time if desired.
 
-## Step Two: Install `munin-pihole-plugins`
+## Step Two: Install
 * Install munin-pihole-plugins
 ```
 ./munin-pihole-plugins --install

@@ -1,8 +1,8 @@
 # Command List
+* Basic list of `munin-pihole-plugins` commands
 
-## List of `munin-pihole-plugins` commands
-
-Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
+## Usage
+* Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 
 | Option | GNU long option | Meaning |
 | --- | --- | --- |
@@ -18,5 +18,5 @@ Example: `munin-pihole-plugins --help install`
 
 [next_page]: Configuration
 [previous_page]: About
-* [Next Page: Confiiguration][next_page]
+* [Next Page: Configuration][next_page]
 * [Previous Page: About][previous_page]

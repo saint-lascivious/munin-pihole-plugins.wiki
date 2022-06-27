@@ -2,7 +2,7 @@
 
 Your assistance is invaluable in helping to keep `munin-pihole-plugins` secure.
 
-## Supported Versions
+## Supported versions
 
 | Version | Support status |
 | --- | --- |
@@ -10,7 +10,7 @@ Your assistance is invaluable in helping to keep `munin-pihole-plugins` secure.
 | 6.xx.xx | :white_check_mark:
 | < 6.xx.xx | :x: |
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
 Disclosures relating to the security (or insecurity rather) of `munin-pihole-plugins` can be directed in confidence to the following address:
 

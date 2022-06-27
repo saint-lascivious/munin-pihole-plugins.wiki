@@ -2,7 +2,8 @@
 
 ## Plugin Configuration
 
-### Default `/etc/munin/plugin-conf.d/pihole.conf` plugin configuration
+### Default plugin configuration
+* Default `/etc/munin/plugin-conf.d/pihole.conf` plugin configuration
 ```
 [pihole_*]
     user root
@@ -30,7 +31,8 @@ Reset example: `munin-pihole-plugins --configure VERBOSITY_LEVEL RESET`
 
 The configuration file, of which the default is `/etc/munin-pihole-plugins/munin-pihole-plugins.conf`, may be manually created or generated ahead of time if desired, useful for packaging or other automated deployment. This configuration file MUST be a plain text file and MUST consist of the format `VARIABLE=VALUE` (or `VARIABLE="VALUE"` for arrays, like `PLUGIN_LIST`), one variable per line, with no leading whitespace or indentation. Comments to assist usability may exist but MUST be preceeded with a hash (`#`) character.
 
-### Default `munin-pihole-plugins` script environment variables
+### Default script configuration
+* Default `munin-pihole-plugins` script environment variables
 
 | Variable | Default Value |
 | --- | --- |
