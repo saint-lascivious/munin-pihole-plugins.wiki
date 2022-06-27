@@ -164,14 +164,14 @@ A space separated list of `munin-pihole-plugins` plugin IDs used to determine wh
 | Plugin ID | Description |
 | --- | --- |
 | `blocked` | [This plugin shows the number of domains blocked by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_blocked) |
-| `cache` | This plugin shows Pi-hole®'s cache.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache) |
-| `cache_by_type` | This plugin shows Pi-hole®'s cache by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache_by_type) |
-| `clients` | This plugin shows clients seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_clients) |
-| `percent` | This plugin shows Pi-hole®'s blocked query percentage.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_percent) |
-| `queries` | This plugin shows queries seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries) |
-| `replies_by_type` | This plugin shows Pi-hole®'s replies by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_replies_by_type) |
-| `status` | This plugin shows Pi-hole®'s blocking status.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) |
-| `unique_domains` | This plugin shows unique domains seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_unique_domains) |
+| `cache` | [This plugin shows Pi-hole®'s cache.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache) |
+| `cache_by_type` | [This plugin shows Pi-hole®'s cache by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache_by_type) |
+| `clients` | [This plugin shows clients seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_clients) |
+| `percent` | [This plugin shows Pi-hole®'s blocked query percentage.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_percent) |
+| `queries` | [This plugin shows queries seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries) |
+| `replies_by_type` | [This plugin shows Pi-hole®'s replies by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_replies_by_type) |
+| `status` | [This plugin shows Pi-hole®'s blocking status.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) |
+| `unique_domains` | [This plugin shows unique domains seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_unique_domains) |
 
 Example: `export PLUGIN_LIST="blocked percent unique_domains"`
 
