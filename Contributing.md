@@ -44,5 +44,5 @@ Work in Progress pull requests are also welcome to get feedback early on, or if 
 
 [next_page]: Code_of_Conduct
 [previous_page]: Contact
-[Next Page: Code of Conduct][next_page]
-[Previous Page: Contact][previous_page]
+* [Next Page: Code of Conduct][next_page]
+* [Previous Page: Contact][previous_page]

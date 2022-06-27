@@ -133,5 +133,5 @@ at [https://www.contributor-covenant.org/translations][translations].
 
 [next_page]: Security_Policy
 [previous_page]: Contributing
-[Next Page: Security Policy][next_page]
-[Previous Page: Contributing][previous_page]
+* [Next Page: Security Policy][next_page]
+* [Previous Page: Contributing][previous_page]

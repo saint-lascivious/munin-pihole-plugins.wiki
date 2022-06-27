@@ -20,5 +20,5 @@ Graphs should be generated at five minute intervals. If you still do not see gra
 
 [next_page]: Contact
 [previous_page]: Advanced_Uninstall
-[Next Page: Contact][next_page]
-[Previous Page: Advanced Uninstall][previous_page]
+* [Next Page: Contact][next_page]
+* [Previous Page: Advanced Uninstall][previous_page]

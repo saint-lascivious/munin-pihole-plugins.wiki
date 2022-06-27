@@ -20,4 +20,4 @@ A black hole for Internet advertisements
 Unbound is a validating, recursive, caching DNS resolver.
 
 [previous_page]: Security_Policy
-[Previous Page: Security][previous_page]
+* [Previous Page: Security][previous_page]

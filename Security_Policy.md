@@ -18,5 +18,5 @@ Disclosures relating to the security (or insecurity rather) of `munin-pihole-plu
 
 [next_page]: Related_Projects
 [previous_page]: Code_of_Conduct
-[Next Page: Related Projects][next_page]
-[Previous Page: Code of Conduct][previous_page]
+* [Next Page: Related Projects][next_page]
+* [Previous Page: Code of Conduct][previous_page]

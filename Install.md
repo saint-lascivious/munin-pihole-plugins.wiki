@@ -40,5 +40,5 @@ If everything went well, you should find [munin-pihole-plugins graphs](https://g
 
 [next_page]: Advanced_Install
 [previous_page]: Example_Graph_Gallery
-[Next Page: Advanced Install][next_page]
-[Previous Page: Example Graph Gallery][previous_page]
+* [Next Page: Advanced Install][next_page]
+* [Previous Page: Example Graph Gallery][previous_page]

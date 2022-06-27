@@ -18,5 +18,5 @@ Example: `munin-pihole-plugins --help install`
 
 [next_page]: Configuration
 [previous_page]: About
-[Next Page: Confiiguration][next_page]
-[Previous Page: About][previous_page]
+* [Next Page: Confiiguration][next_page]
+* [Previous Page: About][previous_page]

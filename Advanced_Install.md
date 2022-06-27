@@ -19,5 +19,5 @@ Example: `munin-pihole-plugins --install --plugins`
 
 [next_page]: Uninstall
 [previous_page]: Install
-[Next Page: Uninstall][next_page]
-[Previous Page: Install][previous_page]
+* [Next Page: Uninstall][next_page]
+* [Previous Page: Install][previous_page]

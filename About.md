@@ -21,5 +21,5 @@ The `pihole_` plugin script is a monolithic plugin that operates differently dep
 
 [next_page]: Command_List
 [previous_page]: Home
-[Next Page: Command List][next_page]
-[Previous Page: Home][previous_page]
+* [Next Page: Command List][next_page]
+* [Previous Page: Home][previous_page]

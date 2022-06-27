@@ -48,5 +48,5 @@ This plugin shows unique domains seen by Pi-hole®.
 
 [next_page]: Install
 [previous_page]: Configuration
-[Next Page: Install][next_page]
-[Previous Page: Configuration][previous_page]
+* [Next Page: Install][next_page]
+* [Previous Page: Configuration][previous_page]

@@ -11,5 +11,5 @@ See the [Advanced Uninstall][advanced_uninstall] page for more installation opti
 
 [next_page]: Advanced_Uninstall
 [previous_page]: Advanced_Install
-[Next Page: Advanced Uninstall][next_page]
-[Previous Page: Previous Page][previous_page]
+* [Next Page: Advanced Uninstall][next_page]
+* [Previous Page: Previous Page][previous_page]

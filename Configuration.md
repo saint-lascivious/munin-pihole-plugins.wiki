@@ -213,5 +213,5 @@ Sets the munin-pihole-plugins script verbosity level on a scale from `0` to `4`,
 
 [next_page]: Example_Graph_Gallery
 [previous_page]: Command_List
-[Next Page: Example Graph Gallery][next_page]
-[Previous Page: Command List][previous_page]
+* [Next Page: Example Graph Gallery][next_page]
+* [Previous Page: Command List][previous_page]

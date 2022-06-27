@@ -19,5 +19,5 @@ Example: `munin-pihole-plugins --uninstall --script`
 
 [next_page]: Help
 [previous_page]: Uninstall
-[Next Page: Help][next_page]
-[Previous Page: Uninstall][previous_page]
+* [Next Page: Help][next_page]
+* [Previous Page: Uninstall][previous_page]

@@ -14,5 +14,5 @@ saint@sainternet.xyz
 
 [next_page]: Contributing
 [previous_page]: Help
-[Next Page: Contributing][next_page]
-[Previous Page: Help][previous_page]
+* [Next Page: Contributing][next_page]
+* [Previous Page: Help][previous_page]
