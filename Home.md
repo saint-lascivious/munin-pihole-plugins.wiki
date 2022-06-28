@@ -31,7 +31,9 @@ Welcome to the **munin-pihole-plugins** wiki.
 * [Security Policy][security_policy]
 * [Related Projects][related_projects]
 
-[[/images/mascot/Wurmple.png]]
+![alt text][logo]
+
+[logo]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/mascot/Wurmple.png "Using the spikes on its rear end, Wurmple peels the bark off trees and feeds on the sap that oozes out. This Pokémon's feet are tipped with suction pads that allow it to cling to glass without slipping."
 
 [next_page]: About
 * [Next Page: About][next_page]
