@@ -16,6 +16,11 @@ In short, if the machine can run [Pi-hole®](https://github.com/pi-hole/pi-hole)
 ## You said "plugin(s)", but I only see one. What gives?
 The `pihole_` [plugin script](https://github.com/saint-lascivious/munin-pihole-plugins/blob/master/usr/share/munin/plugins/pihole_) is a monolithic plugin that operates differently depending on the basename it is executed with, allowing a single script to offer a range of possible functions. The `munin-pihole-plugins` management script manages selected plugins via symbolic link to the primary plugin script.
 
+## munin-pihole-plugins is too long, can I call it mpp for short?
+Yes.
+
+However I, saint-lascivious myself personally, would really rather that you didn't. The proper terms of reference for plugin and script components respectively should be "(the) munin-pihole-plugins plugin" and "(the) munin-pihole-plugins script".
+
 [next_page]: Command_List
 [previous_page]: Home
 * [Next Page: Command List][next_page]
