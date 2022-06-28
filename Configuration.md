@@ -41,6 +41,7 @@ The configuration file, of which the default is `/etc/munin-pihole-plugins/munin
 | `DNS_SERVER` | `208.67.222.222` |
 | `EXTERNAL_CONFIG_DIR` | `/etc/munin-pihole-plugins` |
 | `EXTERNAL_CONFIG_FILE` | `munin-pihole-plugins.conf` |
+| `IGNORE_PIHOLE_ON_HOST` | `false` |
 | `INSTALL_PLUGINS` | `true` |
 | `INSTALL_SCRIPT` | `true` |
 | `INSTALL_WEBSERVER` | `true` |
@@ -100,6 +101,11 @@ Example: `export EXTERNAL_CONFIG_DIR="/etc/munin-pihole-plugins"`
 The name of external configuration file `munin-pihole-plugins` should use, to be created if required.
 
 Example: `export EXTERNAL_CONFIG_FILE="munin-pihole-plugins.conf"`
+
+#### IGNORE_PIHOLE_ON_HOST
+* `IGNORE_PIHOLE_ON_HOST`
+
+Ignore the existance of any potentially incompatible (≥ v6.*) `pihole` binary on the host server.
 
 #### INSTALL_PLUGINS
 * `INSTALL_PLUGINS`
