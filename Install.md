@@ -39,6 +39,6 @@ Example: `http://192.168.1.100/munin`
 If everything went well, you should find [munin-pihole-plugins graphs](https://github.com/saint-lascivious/munin-pihole-plugins#example-graph-gallery) available to view in the 'dns' category. Otherwise, see the [help section][help].
 
 [next_page]: Advanced_Install
-[previous_page]: Example_Graph_Gallery
+[previous_page]: Configuration
 * [Next Page: Advanced Install][next_page]
-* [Previous Page: Example Graph Gallery][previous_page]
+* [Previous Page: Configuration][previous_page]

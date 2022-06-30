@@ -21,7 +21,7 @@ Yes.
 
 However I, saint-lascivious myself personally, would really rather that you didn't. The proper terms of reference for plugin and script components respectively should be "(the) munin-pihole-plugins plugin" and "(the) munin-pihole-plugins script".
 
-[next_page]: Command_List
+[next_page]: Example_Graph_Gallery
 [previous_page]: Home
-* [Next Page: Command List][next_page]
+* [Next Page: Example Graph Gallery][next_page]
 * [Previous Page: Home][previous_page]

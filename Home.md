@@ -19,9 +19,9 @@ Welcome to the **munin-pihole-plugins** wiki.
 [uninstall]: Uninstall
 [update]: Update
 * [About][about]
+* [Example Graph Gallery][example_graph_gallery]
 * [Command List][command_list]
 * [Configuration][configuration]
-* [Example Graph Gallery][example_graph_gallery]
 * [Install][install]
     * [Advanced Install][advanced_install]
 * [Update][update]

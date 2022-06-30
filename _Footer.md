@@ -7,7 +7,14 @@
 [install]: Install
 [uninstall]: Uninstall
 
-| [[/images/icons/Home.png]] | [[/images/icons/Configuration.png]] | [[/images/icons/Install.png]] |  [[/images/icons/Uninstall.png]] |  [[/images/icons/Help.png]] | [[/images/icons/Bug_Report.png]] |
+[home_icon]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/icons/Home.png "Home page."
+[config_icon]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/icons/Configuration.png "Configure munin-pihole-plugins."
+[install_icon]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/icons/Install.png "Install munin-pihole-plugins."
+[uninstall_icon]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/icons/Uninstall.png "Uninstall munin-pihole-plugins."
+[help_icon]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/icons/Help.png "Get help with munin-pihole-plugins"
+[bug_report_icon]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/icons/Bug_Report.png "Report a bug in munin-pihole-plugins."
+
+| ![alt text][home_icon] | ![alt text][config_icon] | ![alt text][install_icon] | ![alt text][uninstall_icon] | ![alt text][help_icon] | ![alt text][bug_report_icon] |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | [Home][home] | [Configuration][configuration] | [Install][install] | [Uninstall][uninstall] | [Get Help][help] | [Report A Bug](https://github.com/saint-lascivious/munin-pihole-plugins/issues/new?assignees=saint-lascivious&labels=bug&template=BUG_REPORT.md&title=munin-pihole-plugins%3A+bug+report) |
 

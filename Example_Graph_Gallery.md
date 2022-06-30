@@ -1,52 +1,69 @@
 # Example Graph Gallery
 
 ## pihole_blocked
-[[/images/gallery/pihole_blocked-day.png]]
+![alt text][pihole_blocked]
+
+[pihole_blocked]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_blocked-day.png "This plugin shows the number of domains blocked by Pi-hole®."
 
 This plugin shows the number of domains blocked by Pi-hole®.
 
 ## pihole_cache
-[[/images/gallery/pihole_cache-day.png]]
+![alt text][pihole_blocked]
+
+[pihole_cache]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_cache-day.png "This plugin shows Pi-hole®'s cache."
 
 This plugin shows Pi-hole®'s cache.
 
 ## pihole_cache_by_type
+![alt text][pihole_cache_by_type]
 
-[[/images/gallery/pihole_cache_by_type-day.png]]
+[pihole_cache_by_type]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_cache_by_type-day.png "This plugin shows Pi-hole®'s cache by type."
 
 This plugin shows Pi-hole®'s cache by type.
 
 ## pihole_clients
-[[/images/gallery/pihole_clients-day.png]]
+![alt text][pihole_clients]
+
+[pihole_clients]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_clients-day.png "This plugin shows clients seen by Pi-hole®."
 
 This plugin shows clients seen by Pi-hole®.
 
 ## pihole_percent
-[[/images/gallery/pihole_percent-day.png]]
+![alt text][pihole_percent]
+
+[pihole_percent]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_percent-day.png "This plugin shows Pi-hole®'s blocked query percentage."
 
 This plugin shows Pi-hole®'s blocked query percentage.
 
 ## pihole_queries
-[[/images/gallery/pihole_queries-day.png]]
+![alt text][pihole_queries]
+
+[pihole_queries]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_queries-day.png "This plugin shows queries seen by Pi-hole®."
 
 This plugin shows queries seen by Pi-hole®.
 
 ## pihole_replies_by_type
-[[/images/gallery/pihole_replies_by_type-day.png]]
+![alt text][pihole_replies_by_type]
+
+[pihole_replies_by_type]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_replies_by_type-day.png "This plugin shows Pi-hole® replies by type."
 
 This plugin shows Pi-hole® replies by type.
 
 ## pihole_status
-[[/images/gallery/pihole_status-day.png]]
+![alt text][pihole_status]
+
+[pihole_status]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_status-day.png "This plugin shows Pi-hole®'s blocking status."
 
 This plugin shows Pi-hole®'s blocking status.
 
 ## pihole_unique_domains
-[[/images/gallery/pihole_unique_domains-day.png]]
+![alt text][pihole_unique_domains]
+
+[pihole_unique_domains]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_unique_domains-day.png "This plugin shows unique domains seen by Pi-hole®."
 
 This plugin shows unique domains seen by Pi-hole®.
 
-[next_page]: Install
+[next_page]: Command_List
 [previous_page]: Configuration
-* [Next Page: Install][next_page]
+* [Next Page: Command List][next_page]
 * [Previous Page: Configuration][previous_page]
