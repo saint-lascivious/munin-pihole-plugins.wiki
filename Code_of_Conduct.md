@@ -131,7 +131,7 @@ at [https://www.contributor-covenant.org/translations][translations].
 [FAQ]: https://www.contributor-covenant.org/faq
 [translations]: https://www.contributor-covenant.org/translations
 
-[next_page]: Security_Policy
+[next_page]: License
 [previous_page]: Contributing
-* [Next Page: Security Policy][next_page]
+* [Next Page: License][next_page]
 * [Previous Page: Contributing][previous_page]

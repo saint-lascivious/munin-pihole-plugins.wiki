@@ -10,6 +10,6 @@ The `-u`, `uninstall`, `--uninstall` command works in much the same way as the `
 See the [Advanced Uninstall][advanced_uninstall] page for advanced installation strategies.
 
 [next_page]: Advanced_Uninstall
-[previous_page]: Advanced_Install
+[previous_page]: Update
 * [Next Page: Advanced Uninstall][next_page]
-* [Previous Page: Previous Page][previous_page]
+* [Previous Page: Update][previous_page]
