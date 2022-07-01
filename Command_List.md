@@ -4,11 +4,13 @@
 ## Usage
 * Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 
+[show_license]: License
 | Option | GNU long option | Meaning |
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | Display or set environment variables |
 | `-h`, `help` | `--help` | Display help dialogue |
 | `-i`, `install` | `--install` | Install munin-pihole-plugins |
+| `-s`, `show` | `--show` | Display [GNU GPLv3 license][show_license] information |
 | `-u`, `uninstall` | `--uninstall` | Uninstall munin-pihole-plugins |
 | `-v`, `version` | `--version` | Display current and latest versions |
 
