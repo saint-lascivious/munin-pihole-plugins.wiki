@@ -21,6 +21,14 @@ Yes.
 
 However I, saint-lascivious myself personally, would really rather that you didn't. The proper terms of reference for plugin and script components respectively should be "(the) munin-pihole-plugins plugin" and "(the) munin-pihole-plugins script".
 
+## How do I install munin-pihole-plugins?
+[install]: Install
+Installing `munin-pihole-plugins` is easy, check out the installation documentation [here][install].
+
+## How do I update munin-pihole-plugins?
+[update]: Update
+Updating `munin-pihole-plugins` is just as easy, check out the documentation for updating [here][update].
+
 [next_page]: Example_Graph_Gallery
 [previous_page]: Home
 * [Next Page: Example Graph Gallery][next_page]
