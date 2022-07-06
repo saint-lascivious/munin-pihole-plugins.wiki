@@ -110,7 +110,7 @@ Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_FILE "munin-pihole-pl
 #### HOLD_DURATION
 * `HOLD_DURATION`
 
-A length of time defined in seconds (default: `0`), which `munin-pihole-plugins` should wait between outputting user information, allowing the user to see what's happening more easily. Added by user request.
+Sets the dwell time on a scale from `0` to `5` seconds (default: `0`), which `munin-pihole-plugins` should wait between outputting user information, allowing the user to see what's happening more easily. Added by user request.
 
 Example: `munin-pihole-plugins --configure HOLD_DURATION 2`
 
