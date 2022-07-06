@@ -41,6 +41,7 @@ The configuration file, of which the default is `/etc/munin-pihole-plugins/munin
 | `DNS_SERVER` | `208.67.222.222` |
 | `EXTERNAL_CONFIG_DIR` | `/etc/munin-pihole-plugins` |
 | `EXTERNAL_CONFIG_FILE` | `munin-pihole-plugins.conf` |
+| `HOLD_DURATION` | `0` |
 | `IGNORE_PIHOLE_ON_HOST` | `false` |
 | `INSTALL_PLUGINS` | `true` |
 | `INSTALL_SCRIPT` | `true` |
@@ -65,10 +66,14 @@ The configuration file, of which the default is `/etc/munin-pihole-plugins/munin
 
 The branch used when checking the `munin-pihole-plugins` script version or installing `munin-pihole-plugins`. Valid options are `development` and `master`, of which the default is `master`. Invalid options will be rejected.
 
+Example `munin-pihole-plugins --configure BRANCH development`
+
 #### DNS_PORT
 * `DNS_PORT`
 
 The port which the `munin-pihole-plugins` script will contact in order to contact `DNS_SERVER`.
+
+Example `munin-pihole-plugins --configure DNS_PORT 53`
 
 #### DNS_SERVER
 * `DNS_SERVER`
@@ -93,54 +98,77 @@ Example: `munin-pihole-plugins --configure DNS_SERVER LOCALHOST`
 
 The directory in which an external configuration file should be located, to be created if required.
 
-Example: `export EXTERNAL_CONFIG_DIR="/etc/munin-pihole-plugins"`
+Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_DIR "/etc/munin-pihole-plugins"`
 
 #### EXTERNAL_CONFIG_FILE
 * `EXTERNAL_CONFIG_FILE`
 
 The name of external configuration file `munin-pihole-plugins` should use, to be created if required.
 
-Example: `export EXTERNAL_CONFIG_FILE="munin-pihole-plugins.conf"`
+Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_FILE "munin-pihole-plugins.conf"`
+
+#### HOLD_DURATION
+* `HOLD_DURATION`
+
+A length of time defined in seconds (default: `0`), which `munin-pihole-plugins` should wait between outputting user information, allowing the user to see what's happening more easily. Added by user request.
+
+Example: `munin-pihole-plugins --configure HOLD_DURATION 2`
 
 #### IGNORE_PIHOLE_ON_HOST
 * `IGNORE_PIHOLE_ON_HOST`
 
 Ignore the existance of any potentially incompatible (≥ v6.*) `pihole` binary on the host server.
 
+Example: `munin-pihole-plugins --configure IGNORE_PIHOLE_ON_HOST true`
+
 #### INSTALL_PLUGINS
 * `INSTALL_PLUGINS`
 
 Disables installation of `munin-node` and `munin-pihole-plugins` plugins if set to any value other than `true`.
+
+Example `munin-pihole-plugins --configure INSTALL_PLUGINS false`
 
 #### INSTALL_SCRIPT
 * `INSTALL_SCRIPT`
 
 Disables installation of the `munin-pihole-plugins` script if set to any value other than `true`.
 
+Example `munin-pihole-plugins --configure INSTALL_SCRIPT false`
+
 #### INSTALL_WEBSERVER
 * `INSTALL_WEBSERVER`
 
 Disables installation of the `munin` webserver and `lighttpd` proxy if set to any value other than `true`. Useful for additional Munin nodes in a multi-node, single-server environment.
+
+Example `munin-pihole-plugins --configure INSTALL_WEBSERVER false`
 
 #### LIGHTTPD_WEBROOT
 * `LIGHTTPD_WEBROOT`
 
 The directory in which, if installed, the Pi-hole® AdminLTE web interface should be found. The presence or absence of a `pihole` directory here is used to determine whether or not `munin-pihole-plugins` should offer to remove `lighttpd` during `munin-pihole-plugins` uninstallation. The `admin` directory is not used for this purpose due to the ambiguity of its name.
 
+Example `munin-pihole-plugins --configure LIGHTTPD_WEBROOT "/var/www/html"`
+
 #### MUNIN_DIR
 * `MUNIN_DIR`
 
 The directory in which the `munin` munin.conf file should be located.
+
+Example `munin-pihole-plugins --configure MUNIN_DIR "/etc/munin"`
 
 #### MUNIN_CONFIG_DIR
 * `MUNIN_CONFIG_DIR`
 
 The directory in which additional `munin` configuration files may be placed, the `munin-pihole-plugins` script will attempt to use this in favour of editing munin.conf directly.
 
+Example `munin-pihole-plugins --configure MUNIN_CONFIG_DIR "/etc/munin/munin-conf.d"`
+
 #### MUNIN_PLUGIN_DIR
 * `MUNIN_PLUGIN_DIR`
 
 The directory in which `munin` plugins should be located.
+
+Example `munin-pihole-plugins --configure MUNIN_PLUGIN_DIR "/usr/share/munin/plugins"`
 
 #### MUNIN_VERSION
 * `MUNIN_VERSION`
@@ -152,15 +180,21 @@ The Munin version to target when configuring the `lighttpd` proxy. Available opt
 | `latest` | munin 2.99+ |
 | `stable` | munin 2.* |
 
+Example `munin-pihole-plugins --configure MUNIN_VERSION latest`
+
 #### NODE_PLUGIN_DIR
 * `NODE_PLUGIN_DIR`
 
 The directory in which `munin-node` plugin symbolic links should be created.
 
+Example `munin-pihole-plugins --configure NODE_PLUGIN_DIR ""`
+
 #### PLUGIN_CONFIG_DIR
 * `PLUGIN_CONFIG_DIR`
 
 The directory in which individual `munin-node` plugin configurations should be located.
+
+Example `munin-pihole-plugins --configure PLUGIN_CONFIG_DIR ""`
 
 #### PLUGIN_LIST
 * `PLUGIN_LIST`
@@ -186,25 +220,35 @@ Example: `export PLUGIN_LIST="blocked percent unique_domains"`
 
 The directory in which `lighttpd`'s external.conf should be located.
 
+Example `munin-pihole-plugins --configure PROXY_CONFIG_DIR "/etc/lighttpd"`
+
 #### SCRIPT_DIR
 * `SCRIPT_DIR`
 
 The directory in which the `munin-pihole-plugins` script should be located when installed, the `munin-pihole-plugins` script will warn if this directory is not located in the host's $PATH variable and suggest how to correct this.
+
+Example `munin-pihole-plugins --configure SCRIPT_DIR "/etc/munin-pihole-plugins"`
 
 #### SHOW_COLOR
 * `SHOW_COLOR`
 
 Disables color output if set to any value other than `true`.
 
+Example `munin-pihole-plugins --configure SHOW_COLOR false`
+
 #### SKIP_DEPENDENCY_CHECK
 * `SKIP_DEPENDENCY_CHECK`
 
 Disables `apt` and `dpkg-query` based dependency management if set to any value other than `false`.
 
+Example `munin-pihole-plugins --configure SKIP_DEPENDENCY_CHECK true`
+
 #### UPDATE_SELF
 * `UPDATE_SELF`
 
 Disables self update of the `munin-pihole-plugins` script if set to any value other than `true`.
+
+Example `munin-pihole-plugins --configure UPDATE_SELF false`
 
 #### VERBOSITY_LEVEL
 * `VERBOSITY_LEVEL`
@@ -218,6 +262,8 @@ Sets the munin-pihole-plugins script verbosity level on a scale from `0` to `4`,
 | `2` | ++ Questions and Warnings |
 | `3` | +++ Information |
 | `4` | ++++ Additional Information |
+
+Example: `munin-pihole-plugins --configure VERBOSITY_LEVEL 4`
 
 [next_page]: Install
 [previous_page]: Command_List
