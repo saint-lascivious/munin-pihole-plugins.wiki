@@ -36,30 +36,30 @@ The configuration file, of which the default is `/etc/munin-pihole-plugins/munin
 
 | Variable | Default Value |
 | --- | --- |
-| `BRANCH` | `master` |
-| `DNS_PORT` | `53` |
-| `DNS_SERVER` | `208.67.222.222` |
-| `EXTERNAL_CONFIG_DIR` | `/etc/munin-pihole-plugins` |
-| `EXTERNAL_CONFIG_FILE` | `munin-pihole-plugins.conf` |
-| `HOLD_DURATION` | `0` |
-| `IGNORE_PIHOLE_ON_HOST` | `false` |
-| `INSTALL_PLUGINS` | `true` |
-| `INSTALL_SCRIPT` | `true` |
-| `INSTALL_WEBSERVER` | `true` |
-| `LIGHTTPD_WEBROOT` | `/var/www/html` |
-| `MUNIN_DIR` | `/etc/munin` |
-| `MUNIN_CONFIG_DIR` | `/etc/munin/munin-conf.d` |
-| `MUNIN_PLUGIN_DIR` | `/usr/share/munin/plugins` |
-| `MUNIN_VERSION` | `stable` |
-| `NODE_PLUGIN_DIR` | `/etc/munin/plugins` |
-| `PLUGIN_CONFIG_DIR` | `/etc/munin/plugin-conf.d` |
-| `PLUGIN_LIST` | `blocked cache cache_by_type clients percent queries replies_by_type status unique_domains` |
-| `PROXY_CONFIG_DIR` | `/etc/lighttpd` |
-| `SCRIPT_DIR` | `/usr/local/bin` |
-| `SHOW_COLOR` | `true` |
-| `SKIP_DEPENDENCY_CHECK` | `false` |
-| `UPDATE_SELF` | `true` |
-| `VERBOSITY_LEVEL` | `3` |
+| [BRANCH](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#branch) | `master` |
+| [DNS_PORT](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#dns_port) | `53` |
+| [DNS_SERVER](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#dns_server) | `208.67.222.222` |
+| [EXTERNAL_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#external_config_dir) | `/etc/munin-pihole-plugins` |
+| [EXTERNAL_CONFIG_FILE](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#external_config_file) | `munin-pihole-plugins.conf` |
+| [HOLD_DURATION](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#hold_duration) | `0` |
+| [IGNORE_PIHOLE_ON_HOST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#ignore_pihole_on_host) | `false` |
+| [INSTALL_PLUGINS](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_plugins) | `true` |
+| [INSTALL_SCRIPT](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_script) | `true` |
+| [INSTALL_WEBSERVER](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_webserver) | `true` |
+| [LIGHTTPD_WEBROOT](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#lighttpd_webroot) | `/var/www/html` |
+| [MUNIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_dir) | `/etc/munin` |
+| [MUNIN_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_config_dir) | `/etc/munin/munin-conf.d` |
+| [MUNIN_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_plugin_dir) | `/usr/share/munin/plugins` |
+| [MUNIN_VERSION](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_version) | `stable` |
+| [NODE_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#node_plugin_dir) | `/etc/munin/plugins` |
+| [PLUGIN_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_config_dir) | `/etc/munin/plugin-conf.d` |
+| [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) | `blocked cache cache_by_type clients percent queries replies_by_type status unique_domains` |
+| [PROXY_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#proxy_config_dir) | `/etc/lighttpd` |
+| [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir) | `/usr/local/bin` |
+| [SHOW_COLOUR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#show_colour) | `true` |
+| [SKIP_DEPENDENCY_CHECK](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#skip_dependency_check) | `false` |
+| [UPDATE_SELF](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#update_self) | `true` |
+| [VERBOSITY_LEVEL](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level) | `3` |
 
 #### BRANCH
 * `BRANCH`
@@ -110,14 +110,16 @@ Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_FILE "munin-pihole-pl
 #### HOLD_DURATION
 * `HOLD_DURATION`
 
-Sets the dwell time on a scale from `0` to `5` seconds (default: `0`), which `munin-pihole-plugins` should wait between outputting user information, allowing the user to see what's happening more easily. Added by user request.
+Sets the dwell time on a scale from `0` to `5` seconds (default: `0`) which the `munin-pihole-plugins` script should wait between outputting user information, allowing the user to see what's happening more easily.
 
 Example: `munin-pihole-plugins --configure HOLD_DURATION 2`
+
+Note: This was added on user request, to help prevent the `munin-pihole-plugins` script output from "whizzing by too fast to be seen", which might normally be considered a good thing. The maximum value is capped at five seconds, which doesn't seem like very much at all but (depending on the [VERBOSITY_LEVEL](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level)) will slow things down considerably.
 
 #### IGNORE_PIHOLE_ON_HOST
 * `IGNORE_PIHOLE_ON_HOST`
 
-Ignore the existance of any potentially incompatible (≥ v6.*) `pihole` binary on the host server.
+Ignore the existance of any potentially incompatible (≥ v6.*) `pihole` binary on the host server. Potentially required under some (albeit unusual and unlikely) circumstances.
 
 Example: `munin-pihole-plugins --configure IGNORE_PIHOLE_ON_HOST true`
 
@@ -201,17 +203,17 @@ Example `munin-pihole-plugins --configure PLUGIN_CONFIG_DIR ""`
 
 A space separated list of `munin-pihole-plugins` plugin IDs used to determine which plugins will be installed.
 
-| Plugin ID | Description |
-| --- | --- |
-| `blocked` | [This plugin shows the number of domains blocked by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_blocked) |
-| `cache` | [This plugin shows Pi-hole®'s cache.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache) |
-| `cache_by_type` | [This plugin shows Pi-hole®'s cache by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache_by_type) |
-| `clients` | [This plugin shows clients seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_clients) |
-| `percent` | [This plugin shows Pi-hole®'s blocked query percentage.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_percent) |
-| `queries` | [This plugin shows queries seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries) |
-| `replies_by_type` | [This plugin shows Pi-hole®'s replies by type.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_replies_by_type) |
-| `status` | [This plugin shows Pi-hole®'s blocking status.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) |
-| `unique_domains` | [This plugin shows unique domains seen by Pi-hole®.](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_unique_domains) |
+| Plugin ID | Plugin Name | Description |
+| --- | --- | --- |
+| [blocked](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_blocked) | pihole_blocked | This plugin shows the number of domains blocked by Pi-hole®. |
+| [cache](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache) | pihole_cache | This plugin shows Pi-hole®'s cache. |
+| [cache_by_type](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache_by_type) | pihole_cache_by_type | This plugin shows Pi-hole®'s cache by type. |
+| [clients](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_clients) | pihole_clients | This plugin shows clients seen by Pi-hole®. |
+| [percent](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_percent) | pihole_percent | This plugin shows Pi-hole®'s blocked query percentage. |
+| [queries](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries) | pihole_queries | This plugin shows queries seen by Pi-hole®. |
+| [replies_by_type](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_replies_by_type) | pihole_replies_by_type | This plugin shows Pi-hole®'s replies by type. |
+| [status](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) | pihole_status | This plugin shows Pi-hole®'s blocking status. |
+| [unique_domains](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_unique_domains) | pihole_unique_domains | This plugin shows unique domains seen by Pi-hole®. |
 
 Example: `export PLUGIN_LIST="blocked percent unique_domains"`
 
@@ -229,10 +231,10 @@ The directory in which the `munin-pihole-plugins` script should be located when 
 
 Example `munin-pihole-plugins --configure SCRIPT_DIR "/etc/munin-pihole-plugins"`
 
-#### SHOW_COLOR
-* `SHOW_COLOR`
+#### SHOW_COLOUR
+* `SHOW_COLOUR`
 
-Disables color output if set to any value other than `true`.
+Disables coloured terminal output if set to any value other than `true`.
 
 Example `munin-pihole-plugins --configure SHOW_COLOR false`
 
@@ -242,6 +244,8 @@ Example `munin-pihole-plugins --configure SHOW_COLOR false`
 Disables `apt` and `dpkg-query` based dependency management if set to any value other than `false`.
 
 Example `munin-pihole-plugins --configure SKIP_DEPENDENCY_CHECK true`
+
+Note: Basic test-before-use for required binaries is still performed in either case.
 
 #### UPDATE_SELF
 * `UPDATE_SELF`
