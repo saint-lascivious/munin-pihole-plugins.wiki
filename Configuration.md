@@ -31,6 +31,31 @@ Reset example: `munin-pihole-plugins --configure VERBOSITY_LEVEL RESET`
 
 The configuration file, of which the default is `/etc/munin-pihole-plugins/munin-pihole-plugins.conf`, may be manually created or generated ahead of time if desired, useful for packaging or other automated deployment. This configuration file MUST be a plain text file and MUST consist of the format `VARIABLE=VALUE` (or `VARIABLE="VALUE"` for arrays, like `PLUGIN_LIST`), one variable per line, with no leading whitespace or indentation. Comments to assist usability may exist but MUST be preceeded with a hash (`#`) character.
 
+### The -c, configure, --configure command
+
+* Usage: munin-pihole-plugins {--configure [RESET_ALL]|[VARIABLE [VALUE]]}
+
+| Option | GNU long option | Meaning |
+| --- | --- | --- |
+| `-c`, `configure` | `--configure` | Display or set environment variables |
+
+Display a full list of environment variables used by the munin-pihole-plugins script, and their current values. These variables and this command can be used to customize various aspects of the munin-pihole-plugins script's operation.
+
+Takes an optional parameter in the form of a munin-pihole-plugins environment variable to list the value of that variable alone.
+
+Example: 'munin-pihole-plugins --configure INSTALL_PLUGINS'
+
+Takes an optional value for a munin-pihole-plugins environment variable to set the value of that variable.
+
+If the optional value passed is 'RESET', the corresponding environment variable will be reset to its default value. This functionality is only available if the munin-pihole-plugins script is found to exist within `SCRIPT_DIR`.
+
+Examples: 'munin-pihole-plugins --configure DNS_SERVER 127.0.0.1'
+          'munin-pihole-plugins --configure DNS_SERVER RESET'
+
+Takes an optional parameter in the form of RESET_ALL to restore all munin-pihole-plugins environment variables to their default values. Again, this functionality is only available if the munin-pihole-plugins script is found to exist within `SCRIPT_DIR`, whereby it's considered "installed".
+
+Example: 'munin-pihole-plugins --configure RESET_ALL'
+
 ### Default script configuration
 * Default `munin-pihole-plugins` script environment variables
 
