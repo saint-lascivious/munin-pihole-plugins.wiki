@@ -82,6 +82,7 @@ Example: 'munin-pihole-plugins --configure RESET_ALL'
 | [PROXY_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#proxy_config_dir) | `/etc/lighttpd` |
 | [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir) | `/usr/local/bin` |
 | [SHOW_COLOUR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#show_colour) | `true` |
+| [SHOW_HEADER](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#show_header) | `true` |
 | [SKIP_DEPENDENCY_CHECK](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#skip_dependency_check) | `false` |
 | [UPDATE_SELF](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#update_self) | `true` |
 | [VERBOSITY_LEVEL](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level) | `3` |
@@ -262,6 +263,15 @@ Example `munin-pihole-plugins --configure SCRIPT_DIR "/etc/munin-pihole-plugins"
 Disables coloured terminal output if set to any value other than `true`.
 
 Example `munin-pihole-plugins --configure SHOW_COLOR false`
+
+#### SHOW_HEADER
+* `SHOW_HEADER`
+
+I get it. It's not for everyone.
+
+Disables the (super-duper, totally awesome) `munin-pihole-plugins` script ascii header if set to any value other than `true`.
+
+Example `munin-pihole-plugins --configure SHOW_HEADER false`
 
 #### SKIP_DEPENDENCY_CHECK
 * `SKIP_DEPENDENCY_CHECK`
