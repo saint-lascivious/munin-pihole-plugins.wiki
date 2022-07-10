@@ -49,9 +49,7 @@ Takes an optional value for a munin-pihole-plugins environment variable to set t
 
 If the optional value passed is `RESET`, the corresponding environment variable will be reset to its default value. This functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir).
 
-Examples: `munin-pihole-plugins --configure DNS_SERVER 127.0.0.1`
-
-          `munin-pihole-plugins --configure DNS_SERVER RESET`
+Examples: `munin-pihole-plugins --configure DNS_SERVER RESET`
 
 Takes an optional parameter in the form of `RESET_ALL` to restore all munin-pihole-plugins environment variables to their default values. Again, this functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir), whereby it's considered "installed".
 
@@ -216,14 +214,14 @@ Example `munin-pihole-plugins --configure MUNIN_VERSION latest`
 
 The directory in which `munin-node` plugin symbolic links should be created.
 
-Example `munin-pihole-plugins --configure NODE_PLUGIN_DIR ""`
+Example `munin-pihole-plugins --configure NODE_PLUGIN_DIR "/etc/munin/plugins"`
 
 #### PLUGIN_CONFIG_DIR
 * `PLUGIN_CONFIG_DIR`
 
 The directory in which individual `munin-node` plugin configurations should be located.
 
-Example `munin-pihole-plugins --configure PLUGIN_CONFIG_DIR ""`
+Example `munin-pihole-plugins --configure PLUGIN_CONFIG_DIR "/etc/munin/plugin-conf.d"`
 
 #### PLUGIN_LIST
 * `PLUGIN_LIST`
