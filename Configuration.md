@@ -47,14 +47,15 @@ Example: 'munin-pihole-plugins --configure INSTALL_PLUGINS'
 
 Takes an optional value for a munin-pihole-plugins environment variable to set the value of that variable.
 
-If the optional value passed is 'RESET', the corresponding environment variable will be reset to its default value. This functionality is only available if the munin-pihole-plugins script is found to exist within `SCRIPT_DIR`.
+If the optional value passed is `RESET`, the corresponding environment variable will be reset to its default value. This functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir).
 
-Examples: 'munin-pihole-plugins --configure DNS_SERVER 127.0.0.1'
-          'munin-pihole-plugins --configure DNS_SERVER RESET'
+Examples: `munin-pihole-plugins --configure DNS_SERVER 127.0.0.1`
 
-Takes an optional parameter in the form of RESET_ALL to restore all munin-pihole-plugins environment variables to their default values. Again, this functionality is only available if the munin-pihole-plugins script is found to exist within `SCRIPT_DIR`, whereby it's considered "installed".
+          `munin-pihole-plugins --configure DNS_SERVER RESET`
 
-Example: 'munin-pihole-plugins --configure RESET_ALL'
+Takes an optional parameter in the form of `RESET_ALL` to restore all munin-pihole-plugins environment variables to their default values. Again, this functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir), whereby it's considered "installed".
+
+Example: `munin-pihole-plugins --configure RESET_ALL`
 
 ### Default script configuration
 * Default `munin-pihole-plugins` script environment variables
@@ -262,7 +263,7 @@ Example `munin-pihole-plugins --configure SCRIPT_DIR "/etc/munin-pihole-plugins"
 
 Disables coloured terminal output if set to any value other than `true`.
 
-Example `munin-pihole-plugins --configure SHOW_COLOR false`
+Example `munin-pihole-plugins --configure SHOW_COLOUR false`
 
 #### SHOW_HEADER
 * `SHOW_HEADER`
