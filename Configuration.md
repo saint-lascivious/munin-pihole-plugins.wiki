@@ -43,13 +43,13 @@ Display a full list of environment variables used by the munin-pihole-plugins sc
 
 Takes an optional parameter in the form of a munin-pihole-plugins environment variable to list the value of that variable alone.
 
-Example: 'munin-pihole-plugins --configure INSTALL_PLUGINS'
+Example: `munin-pihole-plugins --configure INSTALL_PLUGINS`
 
 Takes an optional value for a munin-pihole-plugins environment variable to set the value of that variable.
 
 If the optional value passed is `RESET`, the corresponding environment variable will be reset to its default value. This functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir).
 
-Examples: `munin-pihole-plugins --configure DNS_SERVER RESET`
+Example: `munin-pihole-plugins --configure DNS_SERVER RESET`
 
 Takes an optional parameter in the form of `RESET_ALL` to restore all munin-pihole-plugins environment variables to their default values. Again, this functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir), whereby it's considered "installed".
 
