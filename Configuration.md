@@ -71,10 +71,10 @@ Example: `munin-pihole-plugins --configure RESET_ALL`
 | [INSTALL_SCRIPT](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_script) | `true` |
 | [INSTALL_WEBSERVER](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_webserver) | `true` |
 | [LIGHTTPD_WEBROOT](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#lighttpd_webroot) | `/var/www/html` |
+| [MUNIN_BRANCH](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_branch) | `stable` |
 | [MUNIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_dir) | `/etc/munin` |
 | [MUNIN_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_config_dir) | `/etc/munin/munin-conf.d` |
 | [MUNIN_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_plugin_dir) | `/usr/share/munin/plugins` |
-| [MUNIN_VERSION](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_version) | `stable` |
 | [NODE_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#node_plugin_dir) | `/etc/munin/plugins` |
 | [PLUGIN_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_config_dir) | `/etc/munin/plugin-conf.d` |
 | [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) | `blocked cache cache_by_type clients percent queries replies_by_type status unique_domains` |
@@ -176,6 +176,18 @@ The directory in which, if installed, the Pi-hole® AdminLTE web interface shoul
 
 Example `munin-pihole-plugins --configure LIGHTTPD_WEBROOT "/var/www/html"`
 
+#### MUNIN_BRANCH
+* `MUNIN_BRANCH`
+
+The Munin branch to target when configuring the `lighttpd` proxy. Available options are `latest` and `stable`, with `stable` being the default value. The `latest` branch should be selected for Munin versions 2.99 or higher.
+
+| Tag | Munin Version Target |
+| --- | --- |
+| `latest` | munin 2.99+ |
+| `stable` | munin 2.* |
+
+Example `munin-pihole-plugins --configure MUNIN_BRANCH latest`
+
 #### MUNIN_DIR
 * `MUNIN_DIR`
 
@@ -196,18 +208,6 @@ Example `munin-pihole-plugins --configure MUNIN_CONFIG_DIR "/etc/munin/munin-con
 The directory in which `munin` plugins should be located.
 
 Example `munin-pihole-plugins --configure MUNIN_PLUGIN_DIR "/usr/share/munin/plugins"`
-
-#### MUNIN_VERSION
-* `MUNIN_VERSION`
-
-The Munin version to target when configuring the `lighttpd` proxy. Available options are `latest` and `stable`, with `stable` being the default value. The `latest` version should be selected for Munin versions 2.99 or higher.
-
-| Tag | Munin Version Target |
-| --- | --- |
-| `latest` | munin 2.99+ |
-| `stable` | munin 2.* |
-
-Example `munin-pihole-plugins --configure MUNIN_VERSION latest`
 
 #### NODE_PLUGIN_DIR
 * `NODE_PLUGIN_DIR`
