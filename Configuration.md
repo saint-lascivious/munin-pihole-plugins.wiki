@@ -13,7 +13,7 @@
     env.cachesuffix ?getCacheInfo&auth=
     #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
 ```
-Provided munin-node and Pi-hole® exist on the same host, the default configuration should Just Work™. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the plugin configuration. The plugin attempts to obtain Pi-hole®'s web password value itself (Pi-hole®'s cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the Pi-hole® host's `/etc/pihole/setupVars.conf` file.
+Provided munin-node and [Pi-hole®](https://pi-hole.net) exist on the same host, the default configuration should Just Work™. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the plugin configuration. The plugin attempts to obtain Pi-hole®'s web password value itself (Pi-hole®'s cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the Pi-hole® host's `/etc/pihole/setupVars.conf` file.
 
 ## Script Configuration
 
@@ -96,7 +96,7 @@ Example `munin-pihole-plugins --configure BRANCH development`
 #### DNS_PORT
 * `DNS_PORT`
 
-The port which the `munin-pihole-plugins` script will contact in order to contact `DNS_SERVER`.
+The port which the `munin-pihole-plugins` script will use in order to contact [DNS_SERVER](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#dns_server).
 
 Example `munin-pihole-plugins --configure DNS_PORT 53`
 
@@ -105,7 +105,7 @@ Example `munin-pihole-plugins --configure DNS_PORT 53`
 
 The DNS server which the `munin-pihole-plugins` script will contact in order to retrieve its version information (from a `TXT` record at `munin-pihole-plugins.sainternet.xyz`). This SHOULD be an IP address rather than a hostname or FQDN when configured manually, and it SHOULD be external. When configured via `-c`, -`configure`, `--configure` this value MUST be an IPv4 address.
 
-When the `munin-pihole-plugins` script is installed locally, the `-c`, `configure`, `--configure` command can set the value of `DNS_SERVER` using user input, or one of the following optional presets:
+When the `munin-pihole-plugins` script is installed locally, the `-c`, `configure`, `--configure` command can set the value of [DNS_SERVER](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#dns_server) using user input, or one of the following optional presets:
 
 | `DNS_SERVER` Preset | Value |
 | --- | --- |
@@ -117,6 +117,8 @@ When the `munin-pihole-plugins` script is installed locally, the `-c`, `configur
 | `QUAD9` | `9.9.9.9` |
 
 Example: `munin-pihole-plugins --configure DNS_SERVER LOCALHOST`
+
+If this server is operating on a port other than `53` (default), you can change this using the [DNS_PORT](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#dns_port) variable.
 
 #### EXTERNAL_CONFIG_DIR
 * `EXTERNAL_CONFIG_DIR`
@@ -139,7 +141,7 @@ Sets the dwell time on a scale from `0` to `5` seconds (default: `0`) which the 
 
 Example: `munin-pihole-plugins --configure HOLD_DURATION 2`
 
-Note: This was added on user request, to help prevent the `munin-pihole-plugins` script output from "whizzing by too fast to be seen", which might normally be considered a good thing. The maximum value is capped at five seconds, which doesn't seem like very much at all but (depending on the [VERBOSITY_LEVEL](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level)) will slow things down considerably.
+Note: Somewhat of an oddity this one. Added upon user request (I'm happy to accomodate), to help prevent the `munin-pihole-plugins` script output from "whizzing by too fast to be seen", which might normally be considered a good thing. The maximum value is capped at five seconds, which doesn't seem like very much at all but (depending on the [VERBOSITY_LEVEL](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level)) will slow things down considerably.
 
 #### IGNORE_PIHOLE_ON_HOST
 * `IGNORE_PIHOLE_ON_HOST`
@@ -172,7 +174,7 @@ Example `munin-pihole-plugins --configure INSTALL_WEBSERVER false`
 #### LIGHTTPD_WEBROOT
 * `LIGHTTPD_WEBROOT`
 
-The directory in which, if installed, the Pi-hole® AdminLTE web interface should be found. The presence or absence of a `pihole` directory here is used to determine whether or not `munin-pihole-plugins` should offer to remove `lighttpd` during `munin-pihole-plugins` uninstallation. The `admin` directory is not used for this purpose due to the ambiguity of its name.
+The directory in which, if installed, the [Pi-hole®](https://pi-hole.net) AdminLTE web interface should be found. The presence or absence of a `pihole` directory here is used to determine whether or not `munin-pihole-plugins` should offer to remove `lighttpd` during `munin-pihole-plugins` uninstallation. The `admin` directory is not used for this purpose due to the ambiguity of its name.
 
 Example `munin-pihole-plugins --configure LIGHTTPD_WEBROOT "/var/www/html"`
 

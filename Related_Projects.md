@@ -3,17 +3,17 @@
 ## lighttpd-external-munin-proxy
 * [lighttpd-external-munin-proxy](https://github.com/saint-lascivious/lighttpd-external-munin-proxy)
 
-lighttpd external.conf for Munin webserver proxy
+lighttpd external.conf proxying Munin's webserver
 
 ## Munin
-* [Munin](https://github.com/munin-monitoring/munin)
+* [Munin](https://munin-monitoring.org/)
 
-Main repository for munin master / node / plugins
+* [Munin on GitHub](https://github.com/munin-monitoring/munin)
 
 ## Pi-hole®
-* [Pi-hole®](https://github.com/pi-hole/pi-hole)
+* [Pi-hole®](https://pi-hole.net)
 
-A black hole for Internet advertisements
+* [Pi-hole® on GitHub](https://github.com/pi-hole/pi-hole)
 
 [previous_page]: Security_Policy
 * [Previous Page: Security][previous_page]
