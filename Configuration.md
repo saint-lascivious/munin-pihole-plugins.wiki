@@ -2,16 +2,17 @@
 
 ## Plugin Configuration
 
-### Default plugin configuration
+### Default munin-pihole-plugins pihole_ plugin configuration
 * Default `/etc/munin/plugin-conf.d/pihole.conf` plugin configuration
 ```
-[pihole_*]
-    user root
-    env.host 127.0.0.1
-    env.port 80
-    env.api /admin/api.php
-    env.cachesuffix ?getCacheInfo&auth=
-    #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
+# [pihole_*]
+#     user root
+#     env.api /admin/api.php
+#     env.cachesuffix ?getCacheInfo&auth=
+#     env.host 127.0.0.1
+#     env.port 80
+#     env.setupvars /etc/pihole/setupVars.conf
+#     #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
 ```
 Provided munin-node and [Pi-hole®](https://pi-hole.net) exist on the same host, the default configuration should Just Work™. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the plugin configuration. The plugin attempts to obtain Pi-hole®'s web password value itself (Pi-hole®'s cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the Pi-hole® host's `/etc/pihole/setupVars.conf` file.
 
@@ -304,6 +305,57 @@ Sets the munin-pihole-plugins script verbosity level on a scale from `0` to `4`,
 | `4` | ++++ Additional Information |
 
 Example: `munin-pihole-plugins --configure VERBOSITY_LEVEL 4`
+
+## Munin Node Configuration
+* Example `/etc/munin/munin-node.conf` multi-server, multi-node access control configuration
+```
+# Set this if the client doesn't report the correct hostname when
+# telnetting to localhost, port 4949
+
+host_name raspberrypi-primary
+
+# A list of addresses that are allowed to connect.  This must be a
+# regular expression, since Net::Server does not understand CIDR-style
+# network notation unless the perl module Net::CIDR is installed.  You
+# may repeat the allow line as many times as you'd like
+
+allow ^127\.0\.0\.1$
+allow ^::1$
+
+# If you have installed the Net::CIDR perl module, you can use one or more
+# cidr_allow and cidr_deny address/mask patterns.  A connecting client must
+# match any cidr_allow, and not match any cidr_deny.  Note that a netmask
+# *must* be provided, even if it's /32
+
+# raspberrypi-primary
+cidr_allow 192.168.1.10/32
+# raspberrypi-secondary
+cidr_allow 192.168.1.20/32
+# raspberrypi-timeserver
+cidr_allow 192.168.1.40/32
+# raspberrypi-desktop
+cidr_allow 192.168.1.100/32
+```
+
+## Munin Server Configuration
+* Example `/etc/munin/munin.conf` or `/etc/munin/munin-conf.d/00-nodes.conf` multi-server, multi-node access control configuration
+```
+[raspberrypi-secondary]
+    address 192.168.1.20
+    use_node_name yes
+
+[raspberrypi-primary]
+    address 192.168.1.10
+    use_node_name yes
+
+[raspberrypi-timeserver]
+    address 192.168.1.40
+    use_node_name yes
+
+[raspberrypi-desktop]
+    address 192.168.1.100
+    use_node_name yes
+```
 
 [next_page]: Install
 [previous_page]: Command_List
