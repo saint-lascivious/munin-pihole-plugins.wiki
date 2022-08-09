@@ -312,7 +312,7 @@ Example: `munin-pihole-plugins --configure VERBOSITY_LEVEL 4`
 # Set this if the client doesn't report the correct hostname when
 # telnetting to localhost, port 4949
 
-host_name raspberrypi-primary
+host_name primary.home
 
 # A list of addresses that are allowed to connect.  This must be a
 # regular expression, since Net::Server does not understand CIDR-style
@@ -327,32 +327,36 @@ allow ^::1$
 # match any cidr_allow, and not match any cidr_deny.  Note that a netmask
 # *must* be provided, even if it's /32
 
-# raspberrypi-primary
+# primary.home
 cidr_allow 192.168.1.10/32
-# raspberrypi-secondary
+# secondary.home
 cidr_allow 192.168.1.20/32
-# raspberrypi-timeserver
+# desktop.home
 cidr_allow 192.168.1.40/32
-# raspberrypi-desktop
+# laptop.home
 cidr_allow 192.168.1.100/32
 ```
 
 ## Munin Server Configuration
 * Example `/etc/munin/munin.conf` or `/etc/munin/munin-conf.d/00-nodes.conf` multi-server, multi-node access control configuration
 ```
-[raspberrypi-secondary]
-    address 192.168.1.20
-    use_node_name yes
-
-[raspberrypi-primary]
+# primary.home
+[primary.home]
     address 192.168.1.10
     use_node_name yes
 
-[raspberrypi-timeserver]
+# secondary.home
+[secondary.home]
+    address 192.168.1.20
+    use_node_name yes
+
+# desktop.home
+[desktop.home]
     address 192.168.1.40
     use_node_name yes
 
-[raspberrypi-desktop]
+# laptop.home
+[laptop.home]
     address 192.168.1.100
     use_node_name yes
 ```
