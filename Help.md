@@ -31,6 +31,33 @@ reply_NODATA.value 9503
 reply_NXDOMAIN.value 919
 ```
 
+* Check the output of the munin-pihole-plugins debug plugin
+
+Example: `munin-pihole-plugins --debug`
+
+Sample output:
+```
+plugin environment:
+api="/admin/api.php"
+cachesuffix="?getCacheInfo&auth="
+host="127.0.0.1"
+port="80"
+setupvars="/etc/pihole/setupVars.conf"
+setupvars exists
+webpassword="012345678910"
+api calls:
+curl -sL "127.0.0.1:80/admin/api.php"
+curl -sL "127.0.0.1:80/admin/api.php?getCacheInfo&auth=012345678910"
+plugin commands:
+curl exists
+contact:
+munin-pihole-plugins.sainternet.xyz
+```
+
+This may help illuminate any problems that may exist in the plugin environment.
+
+* If all else fails
+
 If you still can not get any graphs to display, open an issue in `munin-pihole-plugins`' [issue tracker](https://github.com/saint-lascivious/munin-pihole-plugins/issues) or [contact me][contact] for further support.
 
 [next_page]: Contact
