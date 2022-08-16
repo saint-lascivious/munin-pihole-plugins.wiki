@@ -5,9 +5,10 @@
 * Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 
 [show_license]: License
-| Option | GNU long option | Meaning |
+| Option | GNU long option | Function |
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | Display or set environment variables |
+| `-d`, `debug` | `--debug` |  -d, debug | Install and run the debug plugin |
 | `-h`, `help` | `--help` | Display help dialogue |
 | `-i`, `install` | `--install` | Install munin-pihole-plugins |
 | `-r`, `restart` | `--restart` | Restart munin-pihole-plugins services |

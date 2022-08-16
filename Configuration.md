@@ -36,7 +36,7 @@ The configuration file, of which the default is `/etc/munin-pihole-plugins/munin
 
 * Usage: munin-pihole-plugins {--configure [RESET_ALL]|[VARIABLE [VALUE]]}
 
-| Option | GNU long option | Meaning |
+| Option | GNU long option | Function |
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | Display or set environment variables |
 

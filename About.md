@@ -8,6 +8,15 @@ To expand on the project's tag line somewhat, `munin-pihole-plugins` is a [Munin
 
 Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring distributed system monitoring platforms to the masses… More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognizing that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing [installation](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Install#install) in a few simple [commands](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#command-list), in ~5 minutes or less.
 
+## Features
+* GNU GPLv3+ free software
+* Monolithic plugin
+* Opportunistic bash-completion and pagination support
+* Rich help commands
+* Self update
+* Simple command based configuration
+* Variable levels of verbosity
+
 ## What systems does munin-pihole-plugins run on?
 The management script has been constructed and tested primarily within Debian and Ubuntu derivative environments, with [dependency satisfaction](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#skip_dependency_check) revolving around `dpkg-query` and `apt`. The intention is that `munin-pihole-plugins` and `pihole` are deployed on the same server, as there are several common dependencies, but this does not necessarily have to be the case and the plugin(s) are capable of being [configured](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin-configuration) to monitor a remote `pihole` instance.
 
@@ -19,7 +28,7 @@ The `pihole_` [plugin script](https://github.com/saint-lascivious/munin-pihole-p
 ## munin-pihole-plugins is too long, can I call it mpp for short?
 Yes.
 
-However I, saint-lascivious myself personally, would really rather that you didn't. The proper terms of reference for plugin and script components respectively should be "(the) munin-pihole-plugins plugin" and "(the) munin-pihole-plugins script".
+However, I would really rather that you didn't. The proper terms of reference for plugin and script components respectively should be "(the) munin-pihole-plugins plugin" and "(the) munin-pihole-plugins script".
 
 ## How do I install munin-pihole-plugins?
 [install]: Install
