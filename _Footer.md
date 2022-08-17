@@ -21,4 +21,4 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | [Home][home] | [Configuration][configuration] | [Install][install_munin-pihole-plugins] | [Update][update_munin-pihole-plugins] | [Uninstall][uninstall_munin-pihole-plugins] | [Get Help][get_help] | [Discussions](https://github.com/saint-lascivious/munin-pihole-plugins/discussions) | [Report A Bug](https://github.com/saint-lascivious/munin-pihole-plugins/issues/new?assignees=saint-lascivious&labels=bug&template=BUG_REPORT.md&title=munin-pihole-plugins%3A+bug+report) |
 
-<p align="right"><sup><sub>munin-pihole-plugins - saint-lacivious (Hayden Pearce), ©2022</sub></sup></p>
+<p align="right"><sup><sub>munin-pihole-plugins - saint-lascivious (Hayden Pearce), ©2022</sub></sup></p>
