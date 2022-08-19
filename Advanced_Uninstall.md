@@ -1,11 +1,13 @@
 # Advanced Uninstall
+* Usage: munin-pihole-plugins {--uninstall [PARAMETER]}
 
-## Optional uninstallation parameters
-* List of optional parameters for the `-u`, `uninstall`, `--uninstall` command
+| Option | GNU long option | Function |
+| --- | --- | --- |
+| `-u`, `uninstall` | `--uninstall` | Uninstall munin-pihole-plugins |
 
-Basic installation or uninstallation tasks can be governed by passing an optional parameter to the `--uninstall` command.
+Completely uninstall munin-pihole-plugins, you will be asked if you want to uninstall any dependencies that munin-pihole-plugins may have installed.
 
-Usage: `munin-pihole-plugins --uninstall [OPTION]`
+Takes an optional parameter to uninstall just that component.
 
 | Optional Uninstall Parameter | GNU long option | Function |
 | --- | --- | --- |

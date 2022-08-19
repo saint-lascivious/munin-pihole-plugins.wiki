@@ -1,7 +1,7 @@
 # Command List
 * List of `munin-pihole-plugins` commands
 
-## Basic command list
+## Basic Command List
 * Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 
 | Option | GNU long option | Function |
@@ -27,29 +27,19 @@ Example: `munin-pihole-plugins --help --install`
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | Display or set environment variables |
 
-Display a full list of environment variables used by the munin-pihole-plugins
-script, and their current values. These variables and this command can be used
-to customise various aspects of the munin-pihole-plugins script's operation.
+Display a full list of environment variables used by the munin-pihole-plugins script, and their current values. These variables and this command can be used to customise various aspects of the munin-pihole-plugins script's operation.
 
-Takes an optional parameter in the form of a munin-pihole-plugins environment
-variable to list the value of that variable alone.
+Takes an optional parameter in the form of a munin-pihole-plugins environment variable to list the value of that variable alone.
 
 Example: `munin-pihole-plugins --configure INSTALL_PLUGINS`
 
-Takes an optional value for a munin-pihole-plugins environment variable to
-set the value of that variable. If the optional value passed is `RESET`, the
-corresponding environment variable will be reset to its default value. This
-functionality is only available if the munin-pihole-plugins script is found to
-exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir).
+Takes an optional value for a munin-pihole-plugins environment variable to set the value of that variable. If the optional value passed is `RESET`, the corresponding environment variable will be reset to its default value. This functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir).
 
 Examples: `munin-pihole-plugins --configure DNS_SERVER 127.0.0.1`
 
           `munin-pihole-plugins --configure DNS_SERVER RESET`
 
-Takes an optional parameter in the form of `RESET_ALL` to restore all
-munin-pihole-plugins environment variables to their default values. Again,
-this functionality is only available if the munin-pihole-plugins script is
-found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir), whereby it's considered "installed".
+Takes an optional parameter in the form of `RESET_ALL` to restore all munin-pihole-plugins environment variables to their default values. Again, this functionality is only available if the munin-pihole-plugins script is found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir), whereby it's considered "installed".
 
 Example: `munin-pihole-plugins --configure RESET_ALL`
 
@@ -60,8 +50,7 @@ Example: `munin-pihole-plugins --configure RESET_ALL`
 | --- | --- | --- |
 | `-d`, `debug` | `--debug` |  -d, debug | Install and run the debug plugin |
 
-Install and run the debug plugin to examine the current plugin environment.
-The plugin is executed once using `munin-run` and then removed afterwards.
+Install and run the debug plugin to examine the current plugin environment. The plugin is executed once using `munin-run` and then removed afterwards.
 
 Note: This plugin does not configure or produce any graph.
 
@@ -75,6 +64,7 @@ Example: `munin-pihole-plugins --debug`
 | `-h`, `help` | `--help` | Display help dialogue |
 
 Display simple or detailed munin-pihole-plugins help information.
+
 Type `munin-pihole-plugins --help {OPTION [PARAMETER]}` for more detailed explanations of each command.
 
 Example: `munin-pihole-plugins --help --install --plugins`
@@ -86,30 +76,15 @@ Example: `munin-pihole-plugins --help --install --plugins`
 | --- | --- | --- |
 | `-i`, `install` | `--install` | Install munin-pihole-plugins |
 
-Install and configure Munin monitoring server software (default: true), client
-software (default: true), selected munin-pihole-plugins plugins (default: all)
-and install a copy of the munin-pihole-plugins script (default: true) to a
-selected directory (default: /usr/local/bin).
+Install and configure Munin monitoring server software (default: true), client software (default: true), selected munin-pihole-plugins plugins (default: all) and install a copy of the munin-pihole-plugins script (default: true) to a selected directory (default: /usr/local/bin).
 
-The munin-pihole-plugins script will self update (default: true) before install
-if a newer version of the munin-pihole-plugins script is available.
+The munin-pihole-plugins script will self update (default: true) before install if a newer version of the munin-pihole-plugins script is available.
 
-You can run the installation again at any time afterwards to update the
-munin-pihole-plugins script and plugins, optionally selecting which plugins to
-install using the [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) variable.
+You can run the installation again at any time afterwards to update the munin-pihole-plugins script and plugins, optionally selecting which plugins to install using the [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) variable.
 
-Takes an optional parameter to install just that component.
+Example: `munin-pihole-plugins --install`
 
-| Optional Install Parameter | GNU long option | Function |
-| --- | --- | --- |
-| `-p`, `plugins` | `--plugins` | Install and configure `munin-node`, and `munin-pihole-plugins` plugins |
-| `-P`, `plugins-only` | `--plugins-only` | As above, skipping dependency satisfaction |
-| `-s`, `script` | `--script` | Install the munin-pihole-plugins script |
-| `-S`, `script-only` | `--script-only` | As above, skipping dependency satisfaction |
-| `-w`, `webserver` | `--webserver` | Install and configure `munin`, `lighttpd` and `lighttpd-external-munin-proxy` |
-| `-W`, `webserver-only` | `--webserver-only` | As above, skipping dependency satisfaction |
-
-Example: `munin-pihole-plugins --install --plugins`
+For more options, see: [Advanced Install](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Advanced_Install#advanced-install).
 
 ### `-r`, `restart`, `--restart`
 * Usage: `munin-pihole-plugins {--restart [PARAMETER]}`
@@ -120,11 +95,9 @@ Example: `munin-pihole-plugins --install --plugins`
 
 Restart any/all services relevant to munin-pihole-plugins.
 
-The list of services to restart is governed by the states of the [INSTALL_*](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_plugins)
-environment/external configuration variables, all of which default "true".
+The list of services to restart is governed by the states of the [INSTALL_*](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_plugins) environment/external configuration variables, all of which default "true".
 
-Takes an optional parameter to restart only those services involved with
-that munin-pihole-plugins component.
+Takes an optional parameter to restart only those services involved with that munin-pihole-plugins component.
 
 | Optional Parameter | GNU long parameter | Function |
 | --- | --- | --- |
@@ -139,14 +112,14 @@ Example: `munin-pihole-plugins --restart`
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-s`, `show` | `--show` | Display [GNU GPLv3](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#gnu-general-public-license) license information |
+| `-s`, `show` | `--show` | Display GNU GPLv3 license information |
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| -c, conditions | `--conditions` | Show GNU GPLv3 licensing conditions |
-| -g, gnu-gpl | `--gnu-gpl` | Show full GNU GPL v3 license text (less/more terminal paginator required) |
-| -l, liability | `--liability` | Show liability definition |
-| -w, warranty | `--warranty` | Show warranty information |
+| -c, conditions | `--conditions` | Show [GNU GPLv3 licensing conditions](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#terms-and-conditions) |
+| -g, gnu-gpl | `--gnu-gpl` | Show [full GNU GPL v3 license text](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#gnu-general-public-license) (less/more terminal paginator required) |
+| -l, liability | `--liability` | Show [liability definition](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#16-limitation-of-liability) |
+| -w, warranty | `--warranty` | Show [warranty information](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#15-disclaimer-of-warranty) |
 
 Example: `munin-pihole-plugins --show --warranty`
 
@@ -157,21 +130,11 @@ Example: `munin-pihole-plugins --show --warranty`
 | --- | --- | --- |
 | `-u`, `uninstall` | `--uninstall` | Uninstall munin-pihole-plugins |
 
-Completely uninstall munin-pihole-plugins, you will be asked if you want to
-uninstall any dependencies that munin-pihole-plugins may have installed.
+Completely uninstall munin-pihole-plugins, you will be asked if you want to uninstall any dependencies that munin-pihole-plugins may have installed.
 
-Takes an optional parameter to uninstall just that component.
+Example: `munin-pihole-plugins --uninstall`
 
-| Optional Uninstall Parameter | GNU long option | Function |
-| --- | --- | --- |
-| `-p`, `plugins` | `--plugins` | Uninstall `munin-node`, `munin-pihole-plugins` plugins, and related configuration |
-| `-P`, `plugins-only` | `--plugins-only` | As above, skipping dependency removal |
-| `-s`, `script` | `--script` | Uninstall the munin-pihole-plugins script and related configuration |
-| `-S`, `script-only` | `--script-only` | As above, skipping dependency removal |
-| `-w`, `webserver` | `--webserver` | Uninstall `munin`, `lighttpd`, `lighttpd-external-munin-proxy`, and related configuration |
-| `-W`, `webserver-only` | `--webserver-only` | As above, skipping dependency removal |
-
-Example: `munin-pihole-plugins --uninstall --script-only`
+For more options, see: [Advanced Uninstall](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Advanced_Uninstall#advanced-uninstall).
 
 ### `-v`, `version`, `--version`
 * Usage: `munin-pihole-plugins {--version}`
@@ -180,8 +143,7 @@ Example: `munin-pihole-plugins --uninstall --script-only`
 | --- | --- | --- |
 | `-v`, `version` | `--version` | Display current and latest versions |
 
-Display the current munin-pihole-plugins script version, and compare it to
-the latest munin-pihole-plugins script version.
+Display the current munin-pihole-plugins script version, and compare it to the latest munin-pihole-plugins script version.
 
 An additional notification will be displayed if an update is available.
 

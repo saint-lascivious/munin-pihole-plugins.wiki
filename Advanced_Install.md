@@ -1,11 +1,18 @@
 # Advanced Install
 
-## Optional installation parameters
-* List of optional parameters for the `-i`, `install`, `--install` command
+* Usage: `munin-pihole-plugins {--install [PARAMETER]}`
 
-Basic installation or uninstallation tasks can be governed by passing an optional parameter to the `--install` command.
+| Option | GNU long option | Function |
+| --- | --- | --- |
+| `-i`, `install` | `--install` | Install munin-pihole-plugins |
 
-Usage: `munin-pihole-plugins --install [OPTION]`
+Install and configure Munin monitoring server software (default: true), client software (default: true), selected munin-pihole-plugins plugins (default: all) and install a copy of the munin-pihole-plugins script (default: true) to a selected directory (default: /usr/local/bin).
+
+The munin-pihole-plugins script will self update (default: true) before install if a newer version of the munin-pihole-plugins script is available.
+
+You can run the installation again at any time afterwards to update the munin-pihole-plugins script and plugins, optionally selecting which plugins to install using the [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) variable.
+
+Takes an optional parameter to install just that component.
 
 | Optional Install Parameter | GNU long option | Function |
 | --- | --- | --- |
