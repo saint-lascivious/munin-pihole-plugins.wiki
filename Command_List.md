@@ -7,7 +7,7 @@
 | Option | GNU long option | Function |
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | [Display or set environment variables](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-c-configure---configure) |
-| `-d`, `debug` | `--debug` |  -d, debug | [Install and run the debug plugin](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-d-debug---debug) |
+| `-d`, `debug` | `--debug` | [Install and run the debug plugin](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-d-debug---debug) |
 | `-h`, `help` | `--help` | [Display help dialogue](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-h-help---help) |
 | `-i`, `install` | `--install` | [Install munin-pihole-plugins](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-i-install---install) |
 | `-r`, `restart` | `--restart` | [Restart munin-pihole-plugins services](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-r-restart---restart) |
