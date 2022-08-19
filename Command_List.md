@@ -4,7 +4,6 @@
 ## Basic command list
 * Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 
-[license]: License
 | Option | GNU long option | Function |
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | Display or set environment variables |
@@ -12,7 +11,7 @@
 | `-h`, `help` | `--help` | Display help dialogue |
 | `-i`, `install` | `--install` | Install munin-pihole-plugins |
 | `-r`, `restart` | `--restart` | Restart munin-pihole-plugins services |
-| `-s`, `show` | `--show` | Display [ [GNU GPLv3 license][license] information |
+| `-s`, `show` | `--show` | Display GNU GPLv3 license information |
 | `-u`, `uninstall` | `--uninstall` | Uninstall munin-pihole-plugins |
 | `-v`, `version` | `--version` | Display current and latest versions |
 
@@ -140,7 +139,7 @@ Example: `munin-pihole-plugins --restart`
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-s`, `show` | `--show` | Display [GNU GPLv3 license][license] information |
+| `-s`, `show` | `--show` | Display GNU GPLv3 license information |
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
