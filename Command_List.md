@@ -4,7 +4,7 @@
 ## Basic command list
 * Usage: `munin-pihole-plugins {OPTION [PARAMETER]}`
 
-[show_license]: License
+[license]: License
 | Option | GNU long option | Function |
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | Display or set environment variables |
@@ -12,13 +12,13 @@
 | `-h`, `help` | `--help` | Display help dialogue |
 | `-i`, `install` | `--install` | Install munin-pihole-plugins |
 | `-r`, `restart` | `--restart` | Restart munin-pihole-plugins services |
-| `-s`, `show` | `--show` | Display [GNU GPLv3 license][show_license] information |
+| `-s`, `show` | `--show` | Display [ [GNU GPLv3 license][license] information |
 | `-u`, `uninstall` | `--uninstall` | Uninstall munin-pihole-plugins |
 | `-v`, `version` | `--version` | Display current and latest versions |
 
 Type `munin-pihole-plugins --help [OPTION]` for more detailed explanations of each command
 
-Example: `munin-pihole-plugins --help install`
+Example: `munin-pihole-plugins --help --install`
 
 ## Expanded Command List
 ### `-c`, `configure`, `--configure`
@@ -41,7 +41,7 @@ Takes an optional value for a munin-pihole-plugins environment variable to
 set the value of that variable. If the optional value passed is `RESET`, the
 corresponding environment variable will be reset to its default value. This
 functionality is only available if the munin-pihole-plugins script is found to
-exist within `SCRIPT_DIR`.
+exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir).
 
 Examples: `munin-pihole-plugins --configure DNS_SERVER 127.0.0.1`
 
@@ -50,7 +50,7 @@ Examples: `munin-pihole-plugins --configure DNS_SERVER 127.0.0.1`
 Takes an optional parameter in the form of `RESET_ALL` to restore all
 munin-pihole-plugins environment variables to their default values. Again,
 this functionality is only available if the munin-pihole-plugins script is
-found to exist within `SCRIPT_DIR`, whereby it's considered "installed".
+found to exist within [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir), whereby it's considered "installed".
 
 Example: `munin-pihole-plugins --configure RESET_ALL`
 
@@ -97,7 +97,7 @@ if a newer version of the munin-pihole-plugins script is available.
 
 You can run the installation again at any time afterwards to update the
 munin-pihole-plugins script and plugins, optionally selecting which plugins to
-install using the PLUGIN_LIST variable.
+install using the [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) variable.
 
 Takes an optional parameter to install just that component.
 
@@ -121,7 +121,7 @@ Example: `munin-pihole-plugins --install --plugins`
 
 Restart any/all services relevant to munin-pihole-plugins.
 
-The list of services to restart is governed by the states of the `INSTALL_*`
+The list of services to restart is governed by the states of the [INSTALL_*](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_plugins)
 environment/external configuration variables, all of which default "true".
 
 Takes an optional parameter to restart only those services involved with
@@ -140,7 +140,7 @@ Example: `munin-pihole-plugins --restart`
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-s`, `show` | `--show` | Display GNU GPLv3 license information |
+| `-s`, `show` | `--show` | Display [GNU GPLv3 license][license] information |
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
