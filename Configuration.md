@@ -243,7 +243,7 @@ A space separated list of `munin-pihole-plugins` plugin IDs used to determine wh
 | [status](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) | pihole_status | This plugin shows Pi-hole®'s blocking status. |
 | [unique_domains](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_unique_domains) | pihole_unique_domains | This plugin shows unique domains seen by Pi-hole®. |
 
-Example: `export PLUGIN_LIST="blocked percent unique_domains"`
+Example: `munin-pihole-plugins --configure PLUGIN_LIST "blocked percent unique_domains"`
 
 #### PROXY_CONFIG_DIR
 * `PROXY_CONFIG_DIR`
