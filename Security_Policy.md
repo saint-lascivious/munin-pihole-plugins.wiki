@@ -8,7 +8,7 @@ Your assistance and contributions are invaluable in helping to keep `munin-pihol
 | --- | --- | --- |
 | 8.xx.xx | development | :white_check_mark:
 | 7.xx.xx | master | :white_check_mark:
-| ≤ 6.xx.xx |  | :x: |
+| ≤ 6.xx.xx | ⁿ/ₐ | :x: |
 
 ## Reporting a vulnerability
 
