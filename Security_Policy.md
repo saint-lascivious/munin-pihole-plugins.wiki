@@ -4,11 +4,11 @@ Your assistance and contributions are invaluable in helping to keep `munin-pihol
 
 ## Supported versions
 
-| Version | Support status |
-| --- | --- |
-| 8.xx.xx | :white_check_mark:
-| 7.xx.xx | :white_check_mark:
-| ≤ 6.xx.xx | :x: |
+| Version | Branch | Support status |
+| --- | --- | --- |
+| 8.xx.xx | development | :white_check_mark:
+| 7.xx.xx | master | :white_check_mark:
+| ≤ 6.xx.xx |  | :x: |
 
 ## Reporting a vulnerability
 
