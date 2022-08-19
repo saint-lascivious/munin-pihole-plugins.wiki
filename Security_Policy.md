@@ -1,14 +1,14 @@
 # Security Policy
 
-Your assistance is invaluable in helping to keep `munin-pihole-plugins` secure.
+Your assistance and contributions are invaluable in helping to keep `munin-pihole-plugins` secure.
 
 ## Supported versions
 
 | Version | Support status |
 | --- | --- |
+| 8.xx.xx | :white_check_mark:
 | 7.xx.xx | :white_check_mark:
-| 6.xx.xx | :white_check_mark:
-| < 6.xx.xx | :x: |
+| ≤ 6.xx.xx | :x: |
 
 ## Reporting a vulnerability
 

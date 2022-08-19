@@ -6,14 +6,14 @@
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-c`, `configure` | `--configure` | Display or set environment variables |
-| `-d`, `debug` | `--debug` |  -d, debug | Install and run the debug plugin |
-| `-h`, `help` | `--help` | Display help dialogue |
-| `-i`, `install` | `--install` | Install munin-pihole-plugins |
-| `-r`, `restart` | `--restart` | Restart munin-pihole-plugins services |
-| `-s`, `show` | `--show` | Display GNU GPLv3 license information |
-| `-u`, `uninstall` | `--uninstall` | Uninstall munin-pihole-plugins |
-| `-v`, `version` | `--version` | Display current and latest versions |
+| `-c`, `configure` | `--configure` | [Display or set environment variables](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-c-configure---configure) |
+| `-d`, `debug` | `--debug` |  -d, debug | [Install and run the debug plugin](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-d-debug---debug) |
+| `-h`, `help` | `--help` | [Display help dialogue](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-h-help---help) |
+| `-i`, `install` | `--install` | [Install munin-pihole-plugins](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-i-install---install) |
+| `-r`, `restart` | `--restart` | [Restart munin-pihole-plugins services](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-r-restart---restart) |
+| `-s`, `show` | `--show` | [Display GNU GPLv3 license information](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-s-show---show) |
+| `-u`, `uninstall` | `--uninstall` | [Uninstall munin-pihole-plugins](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-u-uninstall---uninstall) |
+| `-v`, `version` | `--version` | [Display current and latest versions](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-v-version---version) |
 
 Type `munin-pihole-plugins --help [OPTION]` for more detailed explanations of each command
 
@@ -139,7 +139,7 @@ Example: `munin-pihole-plugins --restart`
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-s`, `show` | `--show` | Display GNU GPLv3 license information |
+| `-s`, `show` | `--show` | Display [GNU GPLv3](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#gnu-general-public-license) license information |
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
