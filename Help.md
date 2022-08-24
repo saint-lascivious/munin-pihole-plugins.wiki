@@ -37,21 +37,26 @@ Example: `munin-pihole-plugins --debug`
 
 Sample output:
 ```
+pihole_debug
+
 plugin environment:
 api="/admin/api.php"
 cachesuffix="?getCacheInfo&auth="
+ftl_portfile="/run/pihole-FTL.port"
+"/run/pihole-FTL.port" exists
+ftlport="4711"
 host="127.0.0.1"
 port="80"
 setupvars="/etc/pihole/setupVars.conf"
-setupvars exists
-webpassword="012345678910"
-api calls:
-curl -sL "127.0.0.1:80/admin/api.php"
-curl -sL "127.0.0.1:80/admin/api.php?getCacheInfo&auth=012345678910"
+"/etc/pihole/setupVars.conf" exists
+webpassword="012345678910ABCDEF019876543210"
+
 plugin commands:
-curl exists
+"nc" exists
+"curl" exists
+
 contact:
-munin-pihole-plugins.sainternet.xyz
+munin-pihole-plugins@sainternet.xyz
 ```
 
 This may help illuminate any problems that may exist in the plugin environment.
