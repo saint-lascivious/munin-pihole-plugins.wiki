@@ -10,6 +10,7 @@
     env.api /admin/api.php
     env.cachesuffix ?getCacheInfo&auth=
     env.ftl_portfile /run/pihole-FTL.port
+    #env.ftlport 4711
     env.host 127.0.0.1
     env.port 80
     env.setupvars /etc/pihole/setupVars.conf

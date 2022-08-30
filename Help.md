@@ -37,6 +37,7 @@ Example: `munin-pihole-plugins --debug`
 
 Sample output:
 ```
+plugin variables:
 api="/admin/api.php"
 cachesuffix="?getCacheInfo&auth="
 ftl_portfile="/run/pihole-FTL.port"
@@ -47,11 +48,34 @@ port="80"
 setupvars="/etc/pihole/setupVars.conf"
 "/etc/pihole/setupVars.conf" exists
 webpassword="012345678910ABCDEF019876543210"
+blocked_crit="1:5000000"
+blocked_warn="0:3000000"
+cache_crit=""
+cache_warn=""
+cache_by_type_crit=""
+cache_by_type_warn=""
+clients_crit="100"
+clients_warn="1:50"
+percent_crit="98"
+percent_warn="1:85"
+queries_crit=""
+queries_warn=""
+replies_by_type_crit=""
+replies_by_type_warn=""
+status_crit="0:1"
+status_warn="1:"
+unique_domains_crit="1:20000"
+unique_domains_warn="0:10000"
+plugin commands:
 "nc" exists
 "curl" exists
+plugin capabilities:
+dirtyconf capability unsupported
+api method:
+json
 ```
 
-This may help illuminate any problems that may exist in the plugin environment.
+This may help illuminate any problems that may exist in the plugin environment and verify any modification(s) theretowards.
 
 * If all else fails
 
