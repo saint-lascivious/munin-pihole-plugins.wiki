@@ -5,16 +5,28 @@
 ### Default munin-pihole-plugins pihole_ plugin configuration
 * Default `/etc/munin/plugin-conf.d/pihole.conf` plugin configuration
 ```
-# [pihole_*]
-#     user root
-#     env.api /admin/api.php
-#     env.cachesuffix ?getCacheInfo&auth=
-#     env.host 127.0.0.1
-#     env.port 80
-#     env.setupvars /etc/pihole/setupVars.conf
-#     #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
+[pihole_*]
+    env.ftl_portfile /run/pihole-FTL.port
+    env.host 127.0.0.1
+    env.port 80
+    env.setupvars /etc/pihole/setupVars.conf
+    #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
+
+    env.blocked_crit 1:5000000
+    env.blocked_warn 0:3000000
+    env.clients_crit 100
+    env.clients_warn 1:50
+    env.percent_crit 98
+    env.percent_warn 1:85
+    env.status_crit 0:1
+    env.status_warn 1:
+    env.unique_domains_crit 1:20000
+    env.unique_domains_warn 0:10000
 ```
-Provided munin-node and [Pi-hole®](https://pi-hole.net) exist on the same host, the default configuration should Just Work™. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the plugin configuration. The plugin attempts to obtain Pi-hole®'s web password value itself (Pi-hole®'s cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the Pi-hole® host's `/etc/pihole/setupVars.conf` file.
+
+The values for `*_crit` and `*_warn` can be a max value or a range separated by colon. E.g. “`min:`”, “`:max`”, “`min:max`”, “`max`”.
+
+Provided munin-node and Pi-hole® exist on the same host, the default configuration should Just Work™. The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (localhost, with pihole-FTL installed). The FTL port is derived from `/run/pihole-FTL.port`. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the plugin configuration. The plugin attempts to obtain a local Pi-hole®'s web password value itself if required (Pi-hole®'s JSON cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the target Pi-hole® host's `/etc/pihole/setupVars.conf` file.
 
 ## Script Configuration
 
