@@ -17,18 +17,18 @@
 
     env.blocked_crit 1:5000000
     env.blocked_warn 0:3000000
-    #env.cache_crit
-    #env.cache_warn
-    #env.cache_by_type_crit
-    #env.cache_by_type_warn
+    env.cache_crit
+    env.cache_warn
+    env.cache_by_type_crit
+    env.cache_by_type_warn
     env.clients_crit 100
     env.clients_warn 1:50
     env.percent_crit 95
     env.percent_warn 1:85
-    #env.queries_crit
-    #env.queries_warn
-    #env.replies_by_type_crit
-    #env.replies_by_type_warn
+    env.queries_crit
+    env.queries_warn
+    env.replies_by_type_crit
+    env.replies_by_type_warn
     env.status_crit 0:1
     env.status_warn 1:
     env.unique_domains_crit 1:20000
@@ -358,7 +358,6 @@ cidr_allow 192.168.1.20/32
 cidr_allow 192.168.1.40/32
 # laptop.home
 cidr_allow 192.168.1.100/32
-```
 
 ## Munin Server Configuration
 * Example `/etc/munin/munin.conf` or `/etc/munin/munin-conf.d/00-nodes.conf` multi-server, multi-node access control configuration
