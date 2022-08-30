@@ -6,15 +6,21 @@ To expand on the project's tag line somewhat, `munin-pihole-plugins` is a [Munin
 ## Okay, sure, …Why?
 [Pi-hole®](https://pi-hole.net/)'s web interface is fine and dandy for telling you what is happening right now, or over the last 24 hour period, but what if we wanted to know what was happening at a precise time yesterday? Or the day before? What if we have multiple Pi-hole® servers? What if we wanted to see correlation over indeterminate periods of time? Pi-hole®'s long term query database can only tell us so much, and it may not even be enabled.
 
-Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring distributed system monitoring platforms to the masses… More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognizing that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing [installation](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Install#install) in a few simple [commands](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#command-list), in ~5 minutes or less.
+Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring distributed system monitoring platforms to the masses…
+
+More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognizing that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing [installation](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Install#install) in a few simple [commands](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#command-list), in ~5 minutes or less.
 
 ## Features
 * GNU GPLv3+ free software
+* Extensive configuration options
 * Monolithic plugin
+* Munin capabilities autoconf, dirtyconf, suggest
+* No user configuration required in many cases
 * Opportunistic bash-completion and pagination support
+* Optional self update, always run the latest version
 * Rich help commands
-* Self update
 * Simple command based configuration
+* User manual
 * Variable levels of verbosity
 
 ## What systems does munin-pihole-plugins run on?
@@ -22,13 +28,13 @@ The management script has been constructed and tested primarily within Debian an
 
 In short, if the machine can run [Pi-hole®](https://pi-hole.net), it can probably run `munin-pihole-plugins` as well. The defaults should Just Work™ in the majority of cases, but if not, `munin-pihole-plugins` is able to be [extensively configured](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script-configuration), allowing for a high degree of "wiggle room".
 
-## You said "plugin(s)", but I only see one. What gives?
-The `pihole_` [plugin script](https://github.com/saint-lascivious/munin-pihole-plugins/blob/master/usr/share/munin/plugins/pihole_) is a monolithic plugin. That is to say that it operates differently depending on the basename it is executed with, allowing a single script to offer a range of possible functions contextually. The `munin-pihole-plugins` management script manages selected plugins by creating symbolic links to the primary plugin script named after the target [plugin ID](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list).
+## You said "plugin(s)", but I only see one in the repository. Didn't there used to be more? What gives?
+The `munin-pihole-plugins` [plugin](https://github.com/saint-lascivious/munin-pihole-plugins/blob/master/usr/share/munin/plugins/pihole_) is monolithic. That is to say that it is capable of opperating in different capacities depending on the basename it is executed with, allowing a single plugin script to offer a wide range of possible functions. The `munin-pihole-plugins` [script](https://github.com/saint-lascivious/munin-pihole-plugins/blob/master/script/munin-pihole-plugins) manages installation of selected plugins by creating symbolic links to the primary plugin script which are named after the intended [plugin ID](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list).
 
-## munin-pihole-plugins is too long, can I call it mpp for short?
+## munin-pihole-plugins is too long/hard to type/something else, can I call it mpp for short?
 Yes.
 
-However, I would really rather that you didn't. The proper terms of reference for plugin and script components respectively should be "(the) munin-pihole-plugins plugin" and "(the) munin-pihole-plugins script".
+However, I would really rather that you didn't. The proper terms of reference for plugin and script components should be "(the) munin-pihole-plugins plugin" and "(the) munin-pihole-plugins script" respectively.
 
 ## How do I install munin-pihole-plugins?
 [install]: Install
