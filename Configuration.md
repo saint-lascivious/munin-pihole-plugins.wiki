@@ -90,6 +90,7 @@ Example: `munin-pihole-plugins --configure RESET_ALL`
 | [DNS_SERVER](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#dns_server) | `208.67.222.222` |
 | [EXTERNAL_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#external_config_dir) | `/etc/munin-pihole-plugins` |
 | [EXTERNAL_CONFIG_FILE](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#external_config_file) | `munin-pihole-plugins.conf` |
+| [FORCE_UPDATE_PLUGIN_CONFIG](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#force_update_plugin_config) | `false` |
 | [HOLD_DURATION](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#hold_duration) | `0` |
 | [IGNORE_PIHOLE_ON_HOST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#ignore_pihole_on_host) | `false` |
 | [INSTALL_PLUGINS](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#install_plugins) | `true` |
@@ -158,6 +159,13 @@ Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_DIR "/etc/munin-pihol
 The name of external configuration file `munin-pihole-plugins` should use, to be created if required.
 
 Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_FILE "munin-pihole-plugins.conf"`
+
+####FORCE_UPDATE_PLUGIN_CONFIG
+* `FORCE_UPDATE_PLUGIN_CONFIG`
+
+Forces the re-installation of the default `munin-pihole-plugins` plugin configuration file `pihole.conf` (default: `false`), which changes periodically. If the configured external configuration directory exists, the currently installed plugin configuration will be saved to the `EXTERNAL_CONFIG_DIR` as `pihole.conf.save` before being overwritten.
+
+Example: `munin-pihole-plugins --configure FORCE_UPDATE_PLUGIN_CONFIG false`
 
 #### HOLD_DURATION
 * `HOLD_DURATION`
