@@ -7,6 +7,8 @@
 
 This plugin shows the number of domains blocked by Pi-hole®.
 
+Note: The default plugin critical and/or warning values can be seen clearly in this graph, and some others below it.
+
 ## pihole_cache
 ![alt text][pihole_cache]
 
@@ -34,8 +36,6 @@ This plugin shows clients seen by Pi-hole®.
 [pihole_percent]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_percent-day.png "This plugin shows Pi-hole®'s blocked query percentage."
 
 This plugin shows Pi-hole®'s blocked query percentage.
-
-Note: The default plugin critical and/or warning values can be seen clearly in this graph.
 
 ## pihole_queries
 ![alt text][pihole_queries]
