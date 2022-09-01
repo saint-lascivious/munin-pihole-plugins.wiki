@@ -1,6 +1,10 @@
 # Configuration
 
+Provided munin-node and Pi-hole® exist on the same host, the default configuration should Just Work™.
+
 ## Plugin Configuration
+
+The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (localhost, with pihole-FTL installed). The FTL port is derived from `/run/pihole-FTL.port`. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the default [plugin configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin-configuration). The plugin attempts to obtain a local Pi-hole®'s web password value itself if required (Pi-hole®'s JSON cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the target Pi-hole® host's `/etc/pihole/setupVars.conf` file.
 
 ### Default munin-pihole-plugins pihole_ plugin configuration
 * Default `/etc/munin/plugin-conf.d/pihole.conf` plugin configuration
@@ -37,8 +41,6 @@
 ```
 
 The values for `*_crit` and `*_warn` can be a max value or a range separated by colon. E.g. “`min:`”, “`:max`”, “`min:max`”, “`max`”.
-
-Provided munin-node and Pi-hole® exist on the same host, the default configuration should Just Work™. The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (localhost, with pihole-FTL installed). The FTL port is derived from `/run/pihole-FTL.port`. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the plugin configuration. The plugin attempts to obtain a local Pi-hole®'s web password value itself if required (Pi-hole®'s JSON cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the target Pi-hole® host's `/etc/pihole/setupVars.conf` file.
 
 ## Script Configuration
 
@@ -165,7 +167,7 @@ Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_FILE "munin-pihole-pl
 
 Forces the re-installation of the default `munin-pihole-plugins` plugin configuration file `pihole.conf` (default: `false`), which changes periodically. If the configured external configuration directory exists, the currently installed plugin configuration will be saved to the `EXTERNAL_CONFIG_DIR` as `pihole.conf.save` before being overwritten.
 
-Example: `munin-pihole-plugins --configure FORCE_UPDATE_PLUGIN_CONFIG false`
+Example: `munin-pihole-plugins --configure FORCE_UPDATE_PLUGIN_CONFIG true`
 
 #### HOLD_DURATION
 * `HOLD_DURATION`

@@ -12,16 +12,19 @@ More seriously, this project exists because of the non-zero overlap between the 
 
 ## Features
 * GNU GPLv3+ free software
-* Extensive configuration options
+* Extensive [configuration options](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#configuration)
+* JSON API support
 * Monolithic plugin
-* Munin capabilities autoconf, dirtyconf, suggest
-* No user configuration required in many cases
+* Munin capabilities: autoconf, dirtyconf, suggest
 * Opportunistic bash-completion and pagination support
-* Optional self update, always run the latest version
+* Optional [self update](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#update_self), always run the latest script version
 * Rich help commands
-* Simple command based configuration
+* Simple [command based configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#the--c-configure---configure-command)
+* Telnet API support
+* User configurable critical/warning notification values
 * User manual
-* Variable levels of verbosity
+* Variable [verbosity](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level)
+* Zero user configuration required in many cases
 
 ## What systems does munin-pihole-plugins run on?
 The management script has been constructed and tested primarily within Debian and Ubuntu derivative environments, with [dependency satisfaction](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#skip_dependency_check) revolving around `dpkg-query` and `apt`. The intention is that `munin-pihole-plugins` and `pihole` are deployed on the same server, as there are several common dependencies, but this does not necessarily have to be the case and the plugin(s) are capable of being [configured](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin-configuration) to monitor a remote `pihole` instance.
