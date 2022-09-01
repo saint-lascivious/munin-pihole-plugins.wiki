@@ -105,7 +105,7 @@ Example: `munin-pihole-plugins --configure RESET_ALL`
 | [MUNIN_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_plugin_dir) | `/usr/share/munin/plugins` |
 | [NODE_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#node_plugin_dir) | `/etc/munin/plugins` |
 | [PLUGIN_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_config_dir) | `/etc/munin/plugin-conf.d` |
-| [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) | `blocked cache cache_by_type clients percent queries replies_by_type status unique_domains` |
+| [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) | `blocked cache cache_by_type clients percent privacy queries replies_by_type status unique_domains` |
 | [PROXY_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#proxy_config_dir) | `/etc/lighttpd` |
 | [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir) | `/usr/local/bin` |
 | [SHOW_COLOUR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#show_colour) | `true` |
@@ -272,6 +272,7 @@ A space separated list of `munin-pihole-plugins` plugin IDs used to determine wh
 | [cache_by_type](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache_by_type) | pihole_cache_by_type | This plugin shows Pi-hole®'s cache by type. |
 | [clients](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_clients) | pihole_clients | This plugin shows clients seen by Pi-hole®. |
 | [percent](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_percent) | pihole_percent | This plugin shows Pi-hole®'s blocked query percentage. |
+| [privacy](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_privacy) | pihole_privacy | This plugin shows Pi-hole®'s privacy level. |
 | [queries](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries) | pihole_queries | This plugin shows queries seen by Pi-hole®. |
 | [replies_by_type](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_replies_by_type) | pihole_replies_by_type | This plugin shows Pi-hole®'s replies by type. |
 | [status](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) | pihole_status | This plugin shows Pi-hole®'s blocking status. |
