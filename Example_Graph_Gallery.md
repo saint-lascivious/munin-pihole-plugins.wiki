@@ -35,7 +35,7 @@ This plugin shows clients seen by Pi-hole®.
 
 This plugin shows Pi-hole®'s blocked query percentage.
 
-Note: The default plugin critical and/or warning values can be seen clearly in this graph and others below it.
+Note: The default plugin critical and/or warning values can be seen clearly in this graph.
 
 ## pihole_queries
 ![alt text][pihole_queries]
