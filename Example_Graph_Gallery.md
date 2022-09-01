@@ -8,7 +8,7 @@
 This plugin shows the number of domains blocked by Pi-hole®.
 
 ## pihole_cache
-![alt text][pihole_blocked]
+![alt text][pihole_cache]
 
 [pihole_cache]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_cache-day.png "This plugin shows Pi-hole®'s cache."
 
