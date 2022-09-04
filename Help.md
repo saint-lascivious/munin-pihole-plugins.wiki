@@ -37,6 +37,8 @@ Example: `munin-pihole-plugins --debug`
 
 Sample output:
 ```
+plugin version:
+"08.08.00"
 plugin variables:
 api="/admin/api.php"
 cachesuffix="?getCacheInfo&auth="
