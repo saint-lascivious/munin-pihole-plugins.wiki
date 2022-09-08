@@ -42,7 +42,7 @@ This plugin shows Pi-hole®'s blocked query percentage.
 
 [pihole_privacy]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_privacy-day.png "This plugin shows Pi-hole®'s privacy level."
 
-This plugin shows Pi-hole®'s privacy level.
+This plugin shows Pi-hole®'s [privacy level](https://docs.pi-hole.net/ftldns/privacylevels/).
 
 ## pihole_queries
 ![alt text][pihole_queries]
@@ -50,6 +50,13 @@ This plugin shows Pi-hole®'s privacy level.
 [pihole_queries]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_queries-day.png "This plugin shows queries seen by Pi-hole®."
 
 This plugin shows queries seen by Pi-hole®.
+
+## pihole_queries_by_type
+![alt text][pihole_queries_by_type]
+
+[pihole_queries_by_type]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/gallery/pihole_queries_by_type-day.png "This plugin shows Pi-hole® queries by type."
+
+This plugin shows Pi-hole® queries by type.
 
 ## pihole_replies_by_type
 ![alt text][pihole_replies_by_type]

@@ -12,7 +12,9 @@ More seriously, this project exists because of the non-zero overlap between the 
 
 ## Features
 * GNU GPLv3+ free software
+* Install any, or all, of [eleven different plugins/graphs](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#example-graph-gallery)
 * Extensive [configuration options](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#configuration)
+* Fifty+ different Pi-hole® data points to monitor
 * JSON API support
 * Monolithic plugin
 * Munin capabilities: autoconf, dirtyconf, suggest
@@ -21,7 +23,7 @@ More seriously, this project exists because of the non-zero overlap between the 
 * Rich help commands
 * Simple [command based configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#the--c-configure---configure-command)
 * Telnet API support
-* User configurable critical/warning notification values
+* User configurable critical/warning alert values for every Pi-hole® data point monitored
 * User manual
 * Variable [verbosity](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level)
 * Zero user configuration required in many cases

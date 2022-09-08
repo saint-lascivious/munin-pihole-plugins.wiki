@@ -1,6 +1,6 @@
-# munin-pihole-plugins
+![alt text][ascii_header]
 
-Welcome to the **munin-pihole-plugins** wiki.
+[ascii_header]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/header/munin-pihole-plugins.png "Munin plugins and management script for monitoring various Pi-hole® statistics."
 
 [about]: About
 [advanced_install]: Advanced_Install

@@ -35,20 +35,20 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.immortal_warn
 
     # pihole_cache_by_type
-    #env.ipv4_crit
-    #env.ipv4_warn
-    #env.ipv6_crit
-    #env.ipv6_warn
-    #env.srv_crit
-    #env.srv_warn
-    #env.cname_crit
-    #env.cname_warn
-    #env.ds_crit
-    #env.ds_warn
-    #env.dnskey_crit
-    #env.dnskey_warn
-    #env.other_crit
-    #env.other_warn
+    #env.cache_A_crit
+    #env.cache_A_warn
+    #env.cache_AAAA_crit
+    #env.cache_AAAA_warn
+    #env.cache_SRV_crit
+    #env.cache_SRV_warn
+    #env.cache_CNAME_crit
+    #env.cache_CNAME_warn
+    #env.cache_DS_crit
+    #env.cache_DS_warn
+    #env.cache_DNSKEY_crit
+    #env.cache_DNSKEY_warn
+    #env.cache_OTHER_crit
+    #env.cache_OTHER_warn
 
     # pihole_clients
     #env.clients_ever_seen_crit
@@ -57,7 +57,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     env.unique_clients_warn 1:50
 
     # pihole_percent
-    env.ads_percentage_today_crit 98
+    env.ads_percentage_today_crit 95
     env.ads_percentage_today_warn 1:85
 
     # pihole_privacy
@@ -73,6 +73,38 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.queries_forwarded_warn
     #env.queries_cached_crit
     #env.queries_cached_warn
+
+    # pihole_queries_by_type
+    #env.query_A_crit
+    #env.query_AAAA_warn
+    #env.query_ANY_crit
+    #env.query_ANY_warn
+    #env.query_DNSKEY_crit
+    #env.query_DNSKEY_warn
+    #env.query_DS_crit
+    #env.query_DS_warn
+    #env.query_HTTPS_crit
+    #env.query_HTTPS_warn
+    #env.query_MX_crit
+    #env.query_MX_warn
+    #env.query_NAPTR_crit
+    #env.query_NAPTR_warn
+    #env.query_NS_crit
+    #env.query_NS_warn
+    #env.query_OTHER_crit
+    #env.query_OTHER_warn
+    #env.query_PTR_crit
+    #env.query_PTR_warn
+    #env.query_RRSIG_crit
+    #env.query_RRSIG_warn
+    #env.query_SOA_crit
+    #env.query_SOA_warn
+    #env.query_SRV_crit
+    #env.query_SRV_warn
+    #env.query_SVCB_crit
+    #env.query_SVCB_warn
+    #env.query_TXT_crit
+    #env.query_TXT_warn
 
     # pihole_replies_by_type
     #env.reply_UNKNOWN_crit
@@ -106,15 +138,14 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
 
     # pihole_status
     env.status_crit 0:1
-    env.status_warn 1:
+    env.status_warn 1:1
 
     # pihole_unique_domains
     env.unique_domains_crit 1:20000
     env.unique_domains_warn 0:10000
 ```
-Uncomment and/or (re-)define relevant env.* variables to override the default values to suit your requirement.
 
-The values for *_crit and *_warn can be a max value or a range separated by colon. E.g. "min:", ":max", "min:max", "max".
+The values for `*_crit` and `*_warn` can be a max value or a range separated by colon. E.g. “`min:`”, “`:max`”, “`min:max`”, “`max`”.
 
 ## Script Configuration
 
@@ -179,7 +210,7 @@ Example: `munin-pihole-plugins --configure RESET_ALL`
 | [MUNIN_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_plugin_dir) | `/usr/share/munin/plugins` |
 | [NODE_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#node_plugin_dir) | `/etc/munin/plugins` |
 | [PLUGIN_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_config_dir) | `/etc/munin/plugin-conf.d` |
-| [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) | `blocked cache cache_by_type clients percent privacy queries replies_by_type status unique_domains` |
+| [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) | `blocked cache cache_by_type clients percent privacy queries queries_by_type replies_by_type status unique_domains` |
 | [PROXY_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#proxy_config_dir) | `/etc/lighttpd` |
 | [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir) | `/usr/local/bin` |
 | [SHOW_COLOUR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#show_colour) | `true` |
@@ -346,8 +377,9 @@ A space separated list of `munin-pihole-plugins` plugin IDs used to determine wh
 | [cache_by_type](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_cache_by_type) | pihole_cache_by_type | This plugin shows Pi-hole®'s cache by type. |
 | [clients](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_clients) | pihole_clients | This plugin shows clients seen by Pi-hole®. |
 | [percent](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_percent) | pihole_percent | This plugin shows Pi-hole®'s blocked query percentage. |
-| [privacy](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_privacy) | pihole_privacy | This plugin shows Pi-hole®'s privacy level. |
+| [privacy](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_privacy) | pihole_privacy | This plugin shows Pi-hole®'s [privacy level](https://docs.pi-hole.net/ftldns/privacylevels/). |
 | [queries](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries) | pihole_queries | This plugin shows queries seen by Pi-hole®. |
+| [queries_by_type](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_queries_by_type) | pihole_queries_by_type | This plugin shows Pi-hole®'s queries by type. |
 | [replies_by_type](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_replies_by_type) | pihole_replies_by_type | This plugin shows Pi-hole®'s replies by type. |
 | [status](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_status) | pihole_status | This plugin shows Pi-hole®'s blocking status. |
 | [unique_domains](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#pihole_unique_domains) | pihole_unique_domains | This plugin shows unique domains seen by Pi-hole®. |
