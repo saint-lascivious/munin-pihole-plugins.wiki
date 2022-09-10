@@ -11,11 +11,15 @@ Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring 
 More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognizing that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing [installation](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Install#install) in a few simple [commands](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#command-list), in ~5 minutes or less.
 
 ## Features
-* GNU GPLv3+ free software
+![alt text][animated_graphs]
+
+[animated_graphs]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/animated/munin-pihole-plugins.gif "Munin plugins and management script for monitoring various Pi-hole® statistics."
+
+* [GNU GPLv3+](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#gnu-general-public-license) free software
 * Install any, or all, of [eleven different plugins/graphs](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#example-graph-gallery)
 * Extensive [configuration options](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#configuration)
 * Fifty+ different Pi-hole® data points to monitor
-* JSON API support
+* JSON/REST API support
 * Monolithic plugin
 * Munin capabilities: autoconf, dirtyconf, suggest
 * Opportunistic bash-completion and pagination support

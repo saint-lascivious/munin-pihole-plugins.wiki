@@ -21,10 +21,12 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
 
     # pihole_blocked
+    env.blocked_rate 3600
     env.domains_being_blocked_crit 1:5000000
     env.domains_being_blocked_warn 0:3000000
 
     # pihole_cache
+    #env.cache_rate
     #env.cache_inserted_crit
     #env.cache_inserted_warn
     #env.cache_live_freed_crit
@@ -35,6 +37,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.immortal_warn
 
     # pihole_cache_by_type
+    #env.cache_by_type_rate
     #env.cache_A_crit
     #env.cache_A_warn
     #env.cache_AAAA_crit
@@ -51,20 +54,24 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.cache_SRV_warn
 
     # pihole_clients
+    env.clients_rate 60
     #env.clients_ever_seen_crit
     #env.clients_ever_seen_warn
     env.unique_clients_crit 100
     env.unique_clients_warn 1:50
 
     # pihole_percent
+    #env.percent_rate
     env.ads_percentage_today_crit 95
     env.ads_percentage_today_warn 1:85
 
     # pihole_privacy
+    #env.privacy_rate
     #env.privacy_level_crit
     #env.privacy_level_warn
 
     # pihole_queries
+    #env.queries_rate
     #env.dns_queries_today_crit
     #env.dns_queries_today_warn
     #env.ads_blocked_today_crit
@@ -75,6 +82,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.queries_cached_warn
 
     # pihole_queries_by_type
+    #env.queries_by_type_rate
     #env.query_A_crit
     #env.query_AAAA_warn
     #env.query_ANY_crit
@@ -107,6 +115,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.query_TXT_warn
 
     # pihole_replies_by_type
+    #env.replies_by_type_rate
     #env.reply_BLOB_crit
     #env.reply_BLOB_warn
     #env.reply_CNAME_crit
@@ -137,15 +146,19 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.reply_UNKNOWN_warn
 
     # pihole_status
+    env.status_rate 60
     env.status_crit 0:1
     env.status_warn 1:1
 
     # pihole_unique_domains
+    #env.unique_domains_rate
     env.unique_domains_crit 1:20000
     env.unique_domains_warn 0:10000
 ```
 
-The values for `*_crit` and `*_warn` can be a max value or a range separated by colon. E.g. “`min:`”, “`:max`”, “`min:max`”, “`max`”.
+The values for `*_rate` is a value in seconds. E.g. "`60`", "`300", "`3600`".
+
+The values for `*_crit` and `*_warn` can be a max value or a range separated by colon. E.g. "`min:`", "`:max`", "`min:max`", "`max`".
 
 ## Script Configuration
 
