@@ -20,6 +20,9 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     env.setupvars /etc/pihole/setupVars.conf
     #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
 
+    # graph category
+    env.graph_category dns
+
     # pihole_blocked
     env.blocked_rate 3600
     env.domains_being_blocked_crit 1:5000000
@@ -27,14 +30,16 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
 
     # pihole_cache
     #env.cache_rate
+    #env.cache_expired_crit
+    #env.cache_expired_warn
+    #env.cache_immortal_crit
+    #env.cache_immortal_warn
     #env.cache_inserted_crit
     #env.cache_inserted_warn
     #env.cache_live_freed_crit
     #env.cache_live_freed_warn
-    #env.expired_crit
-    #env.expired_warn
-    #env.immortal_crit
-    #env.immortal_warn
+    env.cache_size_crit 1:10000
+    env.cache_size_warn 10000:10000
 
     # pihole_cache_by_type
     #env.cache_by_type_rate
@@ -156,7 +161,11 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     env.unique_domains_warn 0:10000
 ```
 
-The values for `*_rate` is a value in seconds. E.g. "`60`", "`300", "`3600`".
+Uncomment and/or (re-)define relevant env.* variables to override the default values to suit your requirement.
+
+The `graph_category` value determines which category `munin-pihole-plugins` graphs will appear in Munin's interface.
+
+The values for `*_rate` is a value in seconds. E.g. "`60`", "`300`", "`3600`".
 
 The values for `*_crit` and `*_warn` can be a max value or a range separated by colon. E.g. "`min:`", "`:max`", "`min:max`", "`max`".
 
