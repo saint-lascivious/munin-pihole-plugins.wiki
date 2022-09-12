@@ -23,6 +23,9 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     # graph category
     env.graph_category dns
 
+    # graph scale
+    env.graph_scale no
+
     # pihole_blocked
     env.blocked_rate 3600
     env.domains_being_blocked_crit 1:5000000
