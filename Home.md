@@ -35,9 +35,11 @@
 * [Security Policy][security_policy]
 * [Related Projects][related_projects]
 
-![alt text][shiny_mascot]
-
-[shiny_mascot]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/mascot/Shiny_Wurmple.png "Using the spikes on its rear end, Wurmple peels the bark off trees and feeds on the sap that oozes out. This Pokémon's feet are tipped with suction pads that allow it to cling to glass without slipping."
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/mascot/Shiny_Wurmple.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/mascot/Wurmple.png">
+  <img alt="Using the spikes on its rear end, Wurmple peels the bark off trees and feeds on the sap that oozes out. This Pokémon's feet are tipped with suction pads that allow it to cling to glass without slipping." src="https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/mascot/Wurmple.png">
+</picture>
 
 [next_page]: About
 * [Next Page: About][next_page]
