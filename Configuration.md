@@ -215,7 +215,7 @@ The configuration file, of which the default is `/etc/munin-pihole-plugins/munin
 | --- | --- | --- |
 | `-c`, `configure` | `--configure` | Display or set environment variables |
 
-Display a full list of environment variables used by the munin-pihole-plugins script, and their current values. These variables and this command can be used to customize various aspects of the munin-pihole-plugins script's operation.
+Display a full list of environment variables used by the munin-pihole-plugins script, and their current values. These variables and this command can be used to customise various aspects of the munin-pihole-plugins script's operation.
 
 Takes an optional parameter in the form of a munin-pihole-plugins environment variable to list the value of that variable alone.
 

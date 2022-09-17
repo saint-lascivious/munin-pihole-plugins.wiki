@@ -8,25 +8,23 @@ To expand on the project's tag line somewhat, `munin-pihole-plugins` is a [Munin
 
 Back in eleventeen-ought-dickity-twain, our forebearers dreamed of way to bring distributed system monitoring platforms to the masses…
 
-More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognizing that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing [installation](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Install#install) in a few simple [commands](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#command-list), in ~5 minutes or less.
+More seriously, this project exists because of the non-zero overlap between the type of people likely to be hosting their own local DNS server(s), and the type of people who may be interested in a full system monitoring platform, while recognising that most people don't know how to or are intimidated by setting such an environment up. This is where the management script portion of `munin-pihole-plugins` really shines, typically allowing [installation](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Install#install) in a few simple [commands](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#command-list), in ~5 minutes or less.
 
 ## Features
-![alt text][animated_graphs]
-
-[animated_graphs]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/animated/munin-pihole-plugins.gif "Munin plugins and management script for monitoring various Pi-hole® statistics."
-
 * [GNU GPLv3+](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#gnu-general-public-license) free software
 * Install any, or all, of [eleven different plugins/graphs](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#example-graph-gallery)
+![alt text][example_graph_animation]
+[example_graph_animation]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/animated/munin-pihole-plugins.gif "Munin plugins and management script for monitoring various Pi-hole® statistics."
 * Extensive [configuration options](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#configuration)
 * Fifty+ different Pi-hole® data points to monitor
-* JSON/REST API support
+* [JSON/REST API](https://discourse.pi-hole.net/t/pi-hole-api/1863) support
 * Monolithic plugin
 * Munin capabilities: autoconf, dirtyconf, suggest
 * Opportunistic bash-completion and pagination support
 * Optional [self update](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#update_self), always run the latest script version
 * Rich help commands
 * Simple [command based configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#the--c-configure---configure-command)
-* Telnet API support
+* [Telnet API](https://docs.pi-hole.net/ftldns/telnet-api/) support
 * User configurable critical/warning alert values for every Pi-hole® data point monitored
 * User manual
 * Variable [verbosity](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level)
