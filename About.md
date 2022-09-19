@@ -13,8 +13,10 @@ More seriously, this project exists because of the non-zero overlap between the 
 ## Features
 * [GNU GPLv3+](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/License#gnu-general-public-license) free software
 * Install any, or all, of [eleven different plugins/graphs](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Example_Graph_Gallery#example-graph-gallery)
+
 ![alt text][example_graph_animation]
 [example_graph_animation]:https://raw.githubusercontent.com/wiki/saint-lascivious/munin-pihole-plugins/images/animated/munin-pihole-plugins.gif "Munin plugins and management script for monitoring various Pi-hole® statistics."
+
 * Extensive [configuration options](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#configuration)
 * Fifty+ different Pi-hole® data points to monitor
 * [JSON/REST API](https://discourse.pi-hole.net/t/pi-hole-api/1863) support
