@@ -25,10 +25,20 @@ Example: `sudo munin-run pihole_replies_by_type`
 Sample output:
 ```
 saint@sainternet:~$ sudo munin-run pihole_replies_by_type 
-reply_CNAME.value 63404
-reply_IP.value 142758
-reply_NODATA.value 9503
-reply_NXDOMAIN.value 919
+reply_BLOB.value 0
+reply_CNAME.value 46
+reply_DNSSEC.value 0
+reply_DOMAIN.value 0
+reply_IP.value 1251
+reply_NODATA.value 9
+reply_NONE.value 0
+reply_NOTIMP.value 0
+reply_NXDOMAIN.value 3
+reply_OTHER.value 0
+reply_REFUSED.value 0
+reply_RRNAME.value 0
+reply_SERVFAIL.value 0
+reply_UNKNOWN.value 9
 ```
 
 * Check the output of the munin-pihole-plugins debug plugin

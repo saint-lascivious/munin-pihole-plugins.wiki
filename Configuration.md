@@ -4,7 +4,7 @@ Provided munin-node and Pi-hole® exist on the same host, the default configurat
 
 ## Plugin Configuration
 
-The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (localhost, with pihole-FTL installed). The FTL port is derived from `/run/pihole-FTL.port`. If you have a non-standard configuration or Pi-hole® is running on a seperate host, you will need to edit the default [plugin configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin-configuration). The plugin attempts to obtain a local Pi-hole®'s web password value itself if required (Pi-hole®'s JSON cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the target Pi-hole® host's `/etc/pihole/setupVars.conf` file.
+The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (localhost, with pihole-FTL installed). The FTL port is derived from the `/run/pihole-FTL.port` file if present. If you have a non-standard configuration or Pi-hole® is running on a separate host, you will need to edit the default [plugin configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin-configuration). The plugin attempts to obtain a local Pi-hole®'s web password value itself if required (Pi-hole®'s JSON cache API requires authentication), if it can not do so the `env.webpassword` value can be located within the target Pi-hole® host's `/etc/pihole/setupVars.conf` file.
 
 ### Default munin-pihole-plugins pihole_ plugin configuration
 * Default `/etc/munin/plugin-conf.d/pihole.conf` plugin configuration
@@ -13,6 +13,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     user root
     env.api /admin/api.php
     env.cachesuffix ?getCacheInfo&auth=
+    env.querysuffix ?getQueryTypes&auth=
     env.ftl_portfile /run/pihole-FTL.port
     #env.ftlport 4711
     env.host 127.0.0.1
@@ -62,7 +63,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.cache_SRV_warn
 
     # pihole_clients
-    env.clients_rate 60
+    #env.clients_rate
     #env.clients_ever_seen_crit
     #env.clients_ever_seen_warn
     env.unique_clients_crit 100
@@ -154,7 +155,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     #env.reply_UNKNOWN_warn
 
     # pihole_status
-    env.status_rate 60
+    #env.status_rate
     env.status_crit 0:1
     env.status_warn 1:1
 
