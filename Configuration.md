@@ -292,6 +292,7 @@ When the `munin-pihole-plugins` script is installed locally, the `-c`, `configur
 | `LOCALHOST` | `127.0.0.1` |
 | `OPENDNS` | `208.67.222.222` (default) |
 | `QUAD9` | `9.9.9.9` |
+| `SAINTERNET` | `119.224.127.171` |
 
 Example: `munin-pihole-plugins --configure DNS_SERVER LOCALHOST`
 
