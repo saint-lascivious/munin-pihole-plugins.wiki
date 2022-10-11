@@ -14,7 +14,7 @@ The `munin-pihole-plugins` plugin uses Pi-hole®'s telnet API if possible (local
     user root
 
     env.api_method telnet
-    env.ftl_portfile /run/pihole-FTL.port
+    env.ftl_conf /etc/pihole/pihole-FTL.conf
     #env.ftl_port 4711
     env.host 127.0.0.1
     env.json_api /admin/api.php
