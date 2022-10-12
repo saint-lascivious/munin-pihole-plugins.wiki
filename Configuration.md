@@ -6,9 +6,9 @@ Provided munin-node and Pi-hole® exist on the same host, the default configurat
 
 The `munin-pihole-plugins` plugin uses Pi-hole®'s `telnet` (default) API, but can be alternately configured to use Pi-hole®'s `json` API, the latter is useful for monitoring a Pi-hole® instance on another host but requires Pi-hole®'s web interface to be installed.
 
-The FTL port is derived from the `/etc/pihole/pihole-FTL.conf` (default) file if present, or is otherwise assumed to be `4711` (default).
-
 If you have a non-standard configuration or Pi-hole® is running on a separate host, you will need to edit the [plugin configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin-configuration) file `/etc/munin/plugin-conf.d/pihole.conf` (default). The plugin attempts to obtain a local Pi-hole®'s web password (`env.webpassword`) value itself if required (Pi-hole®'s `json` API requires authentication for some functions), if it can not do so the required value for `env.webpassword` can be located within the intended target Pi-hole® host's `/etc/pihole/setupVars.conf` (default) file.
+
+The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL.conf` (default) file if present, or is otherwise assumed to be `4711` (default). Likewise, the Pi-hole® `setupVars.conf` file path `env.setupvars` is derived from the `/etc/pihole/pihole-FTL.conf` (default) file if present, or is otherwise assumed to be `/etc/pihole/setupVars.conf` (default).
 
 ### Default munin-pihole-plugins pihole_ plugin configuration
 * Default `/etc/munin/plugin-conf.d/pihole.conf` plugin configuration
@@ -25,7 +25,7 @@ If you have a non-standard configuration or Pi-hole® is running on a separate h
     env.json_cachesuffix ?getCacheInfo&auth=
     env.json_port 80
     env.json_querysuffix ?getQueryTypes&auth=
-    env.setupvars /etc/pihole/setupVars.conf
+    #env.setupvars /etc/pihole/setupVars.conf
     #env.webpassword PIHOLE_SETUPVARS_WEBPASSWORD_HERE
 
     env.graph_category dns
