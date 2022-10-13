@@ -36,11 +36,48 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
 
     # pihole_blocked
     env.blocked_rate 3600
+
+    # pihole_cache
+    #env.cache_rate
+
+    # pihole_cache_by_type
+    #env.cache_by_type_rate
+
+    # pihole_clients
+    #env.clients_rate
+
+    # pihole_percent
+    #env.percent_rate
+
+    # pihole_privacy
+    #env.privacy_rate
+
+    # pihole_queries
+    #env.queries_rate
+
+    # pihole_queries_by_type
+    #env.queries_by_type_rate
+
+    # pihole_replies_by_type
+    #env.replies_by_type_rate
+
+    # pihole_status
+    #env.status_rate
+
+    # pihole_unique_domains
+    #env.unique_domains_rate
+```
+
+### Default munin-pihole-plugins pihole_alerts plugin configuration
+* Default `/etc/munin/plugin-conf.d/pihole_alerts.conf` plugin configuration
+```
+[pihole_*]
+
+    # pihole_blocked
     env.domains_being_blocked_crit 1:5000000
     env.domains_being_blocked_warn 0:3000000
 
     # pihole_cache
-    #env.cache_rate
     #env.cache_expired_crit
     #env.cache_expired_warn
     #env.cache_immortal_crit
@@ -53,7 +90,6 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
     env.cache_size_warn 10000:10000
 
     # pihole_cache_by_type
-    #env.cache_by_type_rate
     #env.cache_A_crit
     #env.cache_A_warn
     #env.cache_AAAA_crit
@@ -70,24 +106,20 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
     #env.cache_SRV_warn
 
     # pihole_clients
-    #env.clients_rate
     #env.clients_ever_seen_crit
     #env.clients_ever_seen_warn
     env.unique_clients_crit 100
     env.unique_clients_warn 1:50
 
     # pihole_percent
-    #env.percent_rate
     env.ads_percentage_today_crit 95
     env.ads_percentage_today_warn 1:85
 
     # pihole_privacy
-    #env.privacy_rate
     env.privacy_level_crit 1:3
     env.privacy_level_warn 3:3
 
     # pihole_queries
-    #env.queries_rate
     #env.dns_queries_today_crit
     #env.dns_queries_today_warn
     #env.ads_blocked_today_crit
@@ -98,7 +130,6 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
     #env.queries_cached_warn
 
     # pihole_queries_by_type
-    #env.queries_by_type_rate
     #env.query_A_crit
     #env.query_AAAA_warn
     #env.query_ANY_crit
@@ -131,7 +162,6 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
     #env.query_TXT_warn
 
     # pihole_replies_by_type
-    #env.replies_by_type_rate
     #env.reply_BLOB_crit
     #env.reply_BLOB_warn
     #env.reply_CNAME_crit
@@ -162,12 +192,10 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
     #env.reply_UNKNOWN_warn
 
     # pihole_status
-    #env.status_rate
     env.status_crit 0:1
     env.status_warn 1:1
 
     # pihole_unique_domains
-    #env.unique_domains_rate
     env.unique_domains_crit 1:20000
     env.unique_domains_warn 0:10000
 ```
@@ -261,6 +289,7 @@ Example: `munin-pihole-plugins --configure RESET_ALL`
 | [MUNIN_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#munin_plugin_dir) | `/usr/share/munin/plugins` |
 | [NODE_PLUGIN_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#node_plugin_dir) | `/etc/munin/plugins` |
 | [PLUGIN_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_config_dir) | `/etc/munin/plugin-conf.d` |
+| [PLUGIN_CONFIG_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_config_list) | `pihole pihole_alerts` |
 | [PLUGIN_LIST](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#plugin_list) | `blocked cache cache_by_type clients percent privacy queries queries_by_type replies_by_type status unique_domains` |
 | [PROXY_CONFIG_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#proxy_config_dir) | `/etc/lighttpd` |
 | [SCRIPT_DIR](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#script_dir) | `/usr/local/bin` |
@@ -416,6 +445,18 @@ Example `munin-pihole-plugins --configure NODE_PLUGIN_DIR "/etc/munin/plugins"`
 The directory in which individual `munin-node` plugin configurations should be located.
 
 Example `munin-pihole-plugins --configure PLUGIN_CONFIG_DIR "/etc/munin/plugin-conf.d"`
+
+#### PLUGIN_CONFIG_LIST
+* `PLUGIN_CONFIG_LIST`
+
+A comma separated list of configuration file IDs used to determine which plugin configuration files will be installed.
+
+| Config ID | Config Name | Description |
+| --- | --- | --- |
+| `pihole` | pihole.conf | Plugin configuration base file. |
+| `pihole_alerts` | pihole_alerts.conf | Plugin warning/critical alert configuration file. |
+
+Example `munin-pihole-plugins --configure PLUGIN_CONFIG_LIST "pihole"`
 
 #### PLUGIN_LIST
 * `PLUGIN_LIST`
