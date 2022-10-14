@@ -351,7 +351,7 @@ Example: `munin-pihole-plugins --configure EXTERNAL_CONFIG_FILE "munin-pihole-pl
 #### FORCE_UPDATE_PLUGIN_CONFIG
 * `FORCE_UPDATE_PLUGIN_CONFIG`
 
-Forces the re-installation of the default `munin-pihole-plugins` plugin configuration file `pihole.conf` (default: `false`), which changes periodically. If the configured external configuration directory exists, the currently installed plugin configuration will be saved to the `EXTERNAL_CONFIG_DIR` as `pihole.conf.save` before being overwritten.
+Forces the re-installation of the default `munin-pihole-plugins` plugin configuration files `pihole.conf` and/or `/etc/munin/plugin-conf.d/pihole_alerts.conf` (default: `false`), which changes periodically. If the configured external configuration directory exists, the currently installed plugin configuration will be saved to the `EXTERNAL_CONFIG_DIR` as `*.conf.save` before being overwritten.
 
 Example: `munin-pihole-plugins --configure FORCE_UPDATE_PLUGIN_CONFIG true`
 
