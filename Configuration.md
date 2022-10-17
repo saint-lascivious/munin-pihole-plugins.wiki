@@ -68,6 +68,30 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
     #env.unique_domains_rate
 ```
 
+Uncomment and/or (re-)define relevant env.* variables to override the default values to suit your requirement.
+
+The `graph_category` value determines which category `munin-pihole-plugins` graphs will appear in Munin's interface. This value MUST be lower case, allowed characters [`a-z0-9`].
+
+The `graph_scale` value determines graph y axis value scaling and may be either `no` or `yes`.
+
+The `graph_type` value determines the graph data type, and can be one of `ABSOLUTE`, `COUNTER`, `DERIVE`, or `GAUGE`. This value MUST be upper case.
+
+The values for `*_rate` is a value in seconds. E.g. "`60`", "`300`", "`3600`".
+
+The values for `graph_height` and `graph_width` specify the dimensions of the graph in pixels, not including the graph legend.
+
+More specific definitions will override less specific definitions, allowing for a very high degree of customisation on a per-plugin basis. For example:
+```
+[pihole_*]
+    env.graph_category pihole
+
+[pihole_clients]
+    env.graph_type COUNTER
+
+[pihole_replies_by_type]
+    env.graph_type DERIVE
+```
+
 ### Default munin-pihole-plugins pihole_alerts plugin configuration
 * Default `/etc/munin/plugin-conf.d/pihole_alerts.conf` plugin configuration
 ```
@@ -202,29 +226,7 @@ The Pi-hole® FTL port `env.ftlport` is derived from the `/etc/pihole/pihole-FTL
 
 Uncomment and/or (re-)define relevant env.* variables to override the default values to suit your requirement.
 
-The `graph_category` value determines which category `munin-pihole-plugins` graphs will appear in Munin's interface. This value MUST be lower case, allowed characters [`a-z0-9`].
-
-The `graph_scale` value determines graph y axis value scaling and may be either `no` or `yes`.
-
-The `graph_type` value determines the graph data type, and can be one of `ABSOLUTE`, `COUNTER`, `DERIVE`, or `GAUGE`. This value MUST be upper case.
-
-The values for `*_rate` is a value in seconds. E.g. "`60`", "`300`", "`3600`".
-
 The values for `*_crit` and `*_warn` can be a max value or a range separated by colon. E.g. "`min:`", "`:max`", "`min:max`", "`max`".
-
-The values for `graph_height` and `graph_width` specify the dimensions of the graph in pixels, not including the graph legend.
-
-More specific definitions will override less specific definitions, allowing for a very high degree of customisation on a per-plugin basis. For example:
-```
-[pihole_*]
-    env.graph_category pihole
-
-[pihole_clients]
-    env.graph_type COUNTER
-
-[pihole_replies_by_type]
-    env.graph_type DERIVE
-```
 
 ## Script Configuration
 
@@ -367,7 +369,7 @@ Note: Somewhat of an oddity this one. Added upon user request (I'm happy to acco
 #### IGNORE_PIHOLE_ON_HOST
 * `IGNORE_PIHOLE_ON_HOST`
 
-Ignore the existance of any potentially incompatible (≥ v6.*) `pihole` binary on the host server. Potentially required under some (albeit unusual and unlikely) circumstances.
+Ignore the existance of any `pihole` binary on the host server.
 
 Example: `munin-pihole-plugins --configure IGNORE_PIHOLE_ON_HOST true`
 
