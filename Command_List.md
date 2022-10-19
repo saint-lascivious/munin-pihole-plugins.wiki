@@ -6,7 +6,8 @@
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-c`, `configure` | `--configure` | [Display or set environment variables](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-c-configure---configure) |
+| `-c`, `checkout` | `--checkout` | [Change munin-pihole-plugins branch](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-c-checkout---checkout) |
+| `-C`, `configure` | `--configure` | [Display or set environment variables](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-C-configure---configure) |
 | `-d`, `debug` | `--debug` | [Install and run the debug plugin](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-d-debug---debug) |
 | `-h`, `help` | `--help` | [Display help dialogue](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-h-help---help) |
 | `-i`, `install` | `--install` | [Install munin-pihole-plugins](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Command_List#-i-install---install) |
@@ -20,12 +21,23 @@ Type `munin-pihole-plugins --help [OPTION]` for more detailed explanations of ea
 Example: `munin-pihole-plugins --help --install`
 
 ## Expanded Command List
-### `-c`, `configure`, `--configure`
+### `-c`, `checkout`, `--checkout`
+* Usage: `munin-pihole-plugins {--checkout [BRANCH]}`
+
+| Option | GNU long option | Function |
+| --- | --- | --- |
+| `-c`, `checkout` | `--checkout` | Change munin-pihole-plugins branch |
+
+Shortcut command to (re)install `munin-pihole-plugins` using the selected branch. Branches available for selection are `development` and `master`.
+
+Example: `./munin-pihole-plugins --checkout development`
+
+### `-C`, `configure`, `--configure`
 * Usage: `munin-pihole-plugins {--configure [RESET_ALL]|[VARIABLE [VALUE]]}`
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-c`, `configure` | `--configure` | Display or set environment variables |
+| `-C`, `configure` | `--configure` | Display or set environment variables |
 
 Display a full list of environment variables used by the munin-pihole-plugins script, and their current values. These variables and this command can be used to customise various aspects of the munin-pihole-plugins script's operation.
 
