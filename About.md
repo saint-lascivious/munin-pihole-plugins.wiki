@@ -28,7 +28,7 @@ More seriously, this project exists because of the non-zero overlap between the 
 * Pi-hole® [JSON/REST API](https://discourse.pi-hole.net/t/pi-hole-api/1863) support
 * Pi-hole® [Telnet API](https://docs.pi-hole.net/ftldns/telnet-api/) support
 * Rich help commands
-* Simple yet powerful [configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#the--c-configure---configure-command) directly from the command line
+* Simple yet powerful [configuration](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#the--C-configure---configure-command) directly from the command line
 * User configurable critical/warning alert values for every Pi-hole® data point monitored
 * User manual
 * Variable levels of [verbosity](https://github.com/saint-lascivious/munin-pihole-plugins/wiki/Configuration#verbosity_level)

@@ -244,13 +244,13 @@ Reset example: `munin-pihole-plugins --configure VERBOSITY_LEVEL RESET`
 
 The configuration file, of which the default is `/etc/munin-pihole-plugins/munin-pihole-plugins.conf`, may be manually created or generated ahead of time if desired, useful for packaging or other automated deployment. This configuration file MUST be a plain text file and MUST consist of the format `VARIABLE=VALUE` (or `VARIABLE="VALUE"` for arrays, like `PLUGIN_LIST`), one variable per line, with no leading whitespace or indentation. Comments to assist usability may exist but MUST be preceeded with a hash (`#`) character.
 
-### The -c, configure, --configure command
+### The -C, configure, --configure command
 
 * Usage: munin-pihole-plugins {--configure [RESET_ALL]|[VARIABLE [VALUE]]}
 
 | Option | GNU long option | Function |
 | --- | --- | --- |
-| `-c`, `configure` | `--configure` | Display or set environment variables |
+| `-C`, `configure` | `--configure` | Display or set environment variables |
 
 Display a full list of environment variables used by the munin-pihole-plugins script, and their current values. These variables and this command can be used to customise various aspects of the munin-pihole-plugins script's operation.
 
