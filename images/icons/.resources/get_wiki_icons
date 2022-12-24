@@ -10,12 +10,20 @@ fetch_material_icons() {
     wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/action/settings/materialiconsoutlined/48dp/1x/outline_settings_black_48dp.png -O ../Configuration.png
     echo "Fetching Discuss icon ..."
     wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/action/speaker_notes/materialiconsoutlined/48dp/1x/outline_speaker_notes_black_48dp.png -O ../Discuss.png
+    echo "Fetching First icon ..."
+    wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/navigation/first_page/materialiconsoutlined/48dp/1x/outline_first_page_black_48dp.png -O ../First.png
     echo "Fetching Help icon ..."
     wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/action/help/materialiconsoutlined/48dp/1x/outline_help_black_48dp.png -O ../Help.png
     echo "Fetching Home icon ..."
     wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/action/home/materialiconsoutlined/48dp/1x/outline_home_black_48dp.png -O ../Home.png
     echo "Fetching Install icon ..."
     wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/action/install_desktop/materialiconsoutlined/48dp/1x/outline_install_desktop_black_48dp.png -O ../Install.png
+    echo "Fetching Last icon ..."
+    wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/navigation/last_page/materialiconsoutlined/48dp/1x/outline_last_page_black_48dp.png -O ../Last.png
+    echo "Fetching Next icon ..."
+    wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/navigation/chevron_right/materialiconsoutlined/48dp/1x/outline_chevron_right_black_48dp.png -O ../Next.png
+    echo "Fetching Previous icon ..."
+    wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/navigation/chevron_left/materialiconsoutlined/48dp/1x/outline_chevron_left_black_48dp.png -O ../Previous.png
     echo "Fetching Uninstall icon ..."
     wget -q --show-progress https://github.com/google/material-design-icons/raw/master/png/action/delete_outline/materialiconsoutlined/48dp/1x/outline_delete_outline_black_48dp.png -O ../Uninstall.png
     echo "Fetching Update icon ..."
