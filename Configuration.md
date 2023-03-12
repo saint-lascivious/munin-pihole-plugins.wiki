@@ -571,6 +571,7 @@ cidr_allow 192.168.1.20/32
 cidr_allow 192.168.1.40/32
 # laptop.home
 cidr_allow 192.168.1.100/32
+```
 
 ## Munin Server Configuration
 * Example `/etc/munin/munin.conf` or `/etc/munin/munin-conf.d/00-nodes.conf` multi-server, multi-node access control configuration
